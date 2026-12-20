@@ -1,0 +1,44 @@
+Statements ae266fa13864f9cc1705ff58c61d7dd016a6274e5607898182157e3ace538f47
+AXIOMS PASS 135 declarations
+Dependencies 149ba1272737bfe80820cbf943cd28723f3133296909164ca45e43315d55c5d1
+Visited 53696 kernel constants including standard dependencies
+Reached axioms Classical.choice, Quot.sound, propext
+Golay.circuit_ge38 reaches 48071 project declarations in 329 modules
+Golay.circuit_ge38 -> Phase2M.Coverage.search9_17_eq_false
+Golay.circuit_ge38 -> Phase2M.Coverage.ge38_of_check -> Phase2M.Coverage.direct_case37
+Golay.circuit_ge38 -> Phase2M.Coverage.ge38_of_check -> Phase2M.Coverage.direct_case37 -> Phase2M.Coverage.physical_model -> Phase2M.Coverage.of_circuit -> Phase2M.Components.physical37 -> A50.count_lower
+Golay.circuit_ge38 -> Phase2M.Coverage.ge38_of_check -> Phase2M.Coverage.direct_case37 -> Phase2M.Coverage.physical_model -> Phase2M.Coverage.of_circuit -> Phase2M.Components.physical37 -> Bound.represent
+Golay.circuit_ge38 -> Phase2M.Coverage.ge38_of_check -> Phase2M.Coverage.direct_case37 -> Phase2M.Coverage.physical_model -> Phase2M.Coverage.of_circuit -> Phase2M.Coverage.of_routed -> Phase2M.Coverage.route_to_rank
+Absent from Golay.circuit_ge38 Golay.circuit_minimum_ge38
+Absent from Golay.circuit_ge38 Golay.Tensor.minimum_size53
+Absent from Golay.circuit_ge38 Golay.circuit_to_minimum_core
+Golay.circuit_minimum_ge38 reaches 49457 project declarations in 344 modules
+Golay.circuit_minimum_ge38 -> Golay.Tensor.obtained_ge30 -> Golay.Tensor.minimum_size53 -> Golay.Tensor.Minimum.order28_impossible -> Phase2M.Coverage.search9_17_eq_false
+Golay.circuit_minimum_ge38 -> Golay.Tensor.obtained_ge30 -> Golay.Tensor.minimum_size53
+Golay.circuit_minimum_ge38 -> Golay.circuit_to_minimum_core
+Golay.circuit_minimum_ge38 -> Golay.circuit_to_minimum_core -> Golay.Tensor.circuit_network
+Golay.circuit_minimum_ge38 -> Golay.Tensor.obtained_ge30 -> Golay.Tensor.minimum_size53 -> Golay.Tensor.Minimum.order28_impossible -> Phase2M.Coverage.general_branch
+Absent from Golay.circuit_minimum_ge38 Golay.circuit_ge38
+Golay.Tensor.minimum_size53 reaches 49422 project declarations in 344 modules
+Golay.Tensor.minimum_size53 -> Golay.Tensor.Minimum.order28_impossible -> Phase2M.Coverage.search9_17_eq_false
+Golay.Tensor.minimum_size53 -> Golay.Tensor.minimum_size
+Golay.Tensor.minimum_size53 -> Golay.Tensor.Minimum.order28_impossible
+Golay.Tensor.minimum_size53 -> Golay.Tensor.Minimum.order28_impossible -> Golay.NetworkCapacity.realized
+Golay.Tensor.minimum_size53 -> Golay.Tensor.minimum_size -> Golay.Tensor.Minimum.order26_impossible -> Golay.NetworkCapacity.impossible36 -> Bound.Check.impossible
+Absent from Golay.Tensor.minimum_size53 Golay.circuit_ge38
+Golay.Tensor.signed_network_size53 reaches 49499 project declarations in 349 modules
+Golay.Tensor.signed_network_size53 -> Golay.Tensor.minimum_size53
+Golay.Tensor.signed_network_size53 -> A50.Five.correct
+Absent from Golay.Tensor.signed_network_size53 Golay.circuit_ge38
+Phase2M.Coverage.search9_17_eq_false reaches 44801 project declarations in 284 modules
+Phase2M.Coverage.search9_17_eq_false -> Phase2M.Coverage.Packed.final_step
+Phase2M.Coverage.search9_17_eq_false -> Phase2M.Coverage.Packed.final_step -> Phase2M.Coverage.Packed.residual_necessary -> Phase2M.Coverage.Packed.census_iff
+Phase2M.Coverage.search9_17_eq_false -> Phase2M.Coverage.Packed.final_step -> Phase2M.Coverage.Packed.residual_necessary -> Phase2M.Coverage.Packed.shrink -> Phase2M.Coverage.Packed.arm_sound
+Phase2M.Coverage.search9_17_eq_false -> Phase2M.Coverage.Packed.remaining_excluded -> Phase2M.Coverage.Packed.discharged_ok -> Phase2M.Coverage.Packed.closed000_ok -> Phase2M.Coverage.Packed.overlap_sound
+Phase2M.Coverage.search9_17_eq_false -> Phase2M.Coverage.Packed.remaining_excluded -> Phase2M.Coverage.Packed.discharge_order
+Phase2M.Coverage.search9_17_eq_false -> Phase2M.Coverage.Packed.remaining_excluded -> Phase2M.Coverage.Packed.discharged_ok
+Phase2M.Coverage.search9_17_eq_false -> Phase2M.Coverage.Packed.final_step -> Phase2M.Coverage.Packed.residual_necessary -> Phase2M.Coverage.Packed.census_iff -> Phase2M.Coverage.Packed.census_member -> Phase2M.Coverage.Packed.list_member -> Phase2M.Coverage.Packed.run_cover -> Phase2M.Coverage.Packed.walk_cover
+Absent from Phase2M.Coverage.search9_17_eq_false Golay.circuit_ge38
+Absent from Phase2M.Coverage.search9_17_eq_false Golay.circuit_minimum_ge38
+DEPENDENCIES PASS all 209 data modules reached by Phase2M.Coverage.search9_17_eq_false
+PASS exact circuit costs, network bounds, exclusion, four negative controls

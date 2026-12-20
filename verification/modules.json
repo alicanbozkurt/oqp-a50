@@ -1,0 +1,1620 @@
+{
+  "A50.lean": {
+    "source": "Kuprel",
+    "sha256": "c28698a88bd927b9a4051c8ccf91cd9ba4bab1dc2c8efed581294ce07e572ac1",
+    "upstream_sha256": "53ef136c86c67597a481233d3b340108a00ef6f8cd72ffedfe71c2fd56661c41"
+  },
+  "Bound/Basic.lean": {
+    "source": "Kuprel",
+    "sha256": "24b085186e84bdb6df870c2dc9749515c3cf2760b89715499f2fda9846c0a7a4",
+    "upstream_sha256": "24b085186e84bdb6df870c2dc9749515c3cf2760b89715499f2fda9846c0a7a4"
+  },
+  "Bound/Charge.lean": {
+    "source": "Kuprel",
+    "sha256": "2892edaa9fac0a7cf9a1358231b150eeb5b70e79c3d708ebfec3c077151b069b",
+    "upstream_sha256": "2892edaa9fac0a7cf9a1358231b150eeb5b70e79c3d708ebfec3c077151b069b"
+  },
+  "Bound/Contract.lean": {
+    "source": "Kuprel",
+    "sha256": "6ce318722b87b13ecb26c17b241825681e7103811fc27d555bbee3d4fb3acdcf",
+    "upstream_sha256": "a8b60508708e0773a15c332852700af53bb146ceaa21c06d980f56c2937d63a4"
+  },
+  "Bound/Core.lean": {
+    "source": "Kuprel",
+    "sha256": "54859a3bee13be973084c41e61037d59f3fa85998f56969d573034df1ffcb87b",
+    "upstream_sha256": "8668db3319f5e5ed637d8a537138356f8eda6aa05a72cce7cecabc50819cbea5"
+  },
+  "Bound/Density.lean": {
+    "source": "Kuprel",
+    "sha256": "b55eda770bac33e7f3706d78b9fe8742c29025c031e411b1d0a63f0673cadccc",
+    "upstream_sha256": "385abc7fb531e34e53f9384290716a1d2ea7fe52c81ea77611207530e546eb87"
+  },
+  "Bound/Distance.lean": {
+    "source": "Kuprel",
+    "sha256": "212deeda7b2dd31286ababc6a32af628204e0cb78e1152ce676ed59131630dd8",
+    "upstream_sha256": "212deeda7b2dd31286ababc6a32af628204e0cb78e1152ce676ed59131630dd8"
+  },
+  "Bound/Labels.lean": {
+    "source": "Kuprel",
+    "sha256": "f2bd600861f039e9e1b04cf17145cb9da0982673ff535e7f24bc723dd97ba65c",
+    "upstream_sha256": "f2bd600861f039e9e1b04cf17145cb9da0982673ff535e7f24bc723dd97ba65c"
+  },
+  "Bound/Lower.lean": {
+    "source": "Kuprel",
+    "sha256": "bdf9a94690d02b825fc9541207b5e1dfb1207525d1c9fdd791c60edb26ea1cdb",
+    "upstream_sha256": "bdf9a94690d02b825fc9541207b5e1dfb1207525d1c9fdd791c60edb26ea1cdb"
+  },
+  "Bound/Network.lean": {
+    "source": "Kuprel",
+    "sha256": "4ec560bb5788a43bef7ddbf57de783c3ef897e2980b4c03df05b68ae323378aa",
+    "upstream_sha256": "d01f7710ec09d1ca9ab9474d2f99b78da97f81b16522c072d266fc2536cd86ba"
+  },
+  "Bound/Overlap.lean": {
+    "source": "Kuprel",
+    "sha256": "00f3b0e27a984381376dbab94ffe1d9413b009a4a9641639c0c8b6eaa4842a6e",
+    "upstream_sha256": "cce5e7983411d5df34e2bdd1fd3b2d27f39dbe92c6fb301d038de50241504244"
+  },
+  "Bound/Paths.lean": {
+    "source": "Kuprel",
+    "sha256": "8266c0db175a7ab2f899e06265185b659352ff3e1e99ebb9c9fbd9d754a26881",
+    "upstream_sha256": "9143464f8aa975dab26638fe41381719f2c5e56d9d6389919d3a2b4cbfa585a0"
+  },
+  "Bound/Prune.lean": {
+    "source": "Kuprel",
+    "sha256": "640e17bd4351ef64855d7f35c073171d93b58df25faf4dd92fe9e13dceaa46d9",
+    "upstream_sha256": "b61221928fc70e8704cf532ebeaeac85649478c24020b6ea8226bf71fd6fba79"
+  },
+  "Bound/PruneData.lean": {
+    "source": "Kuprel",
+    "sha256": "e3f26cf61c484cb6c066227c9528fd50126fade43938301de878c2b4ca7dbd79",
+    "upstream_sha256": "e3f26cf61c484cb6c066227c9528fd50126fade43938301de878c2b4ca7dbd79"
+  },
+  "Bound/Reduce.lean": {
+    "source": "Kuprel",
+    "sha256": "c259a1eebf5ad467348c0d246b531895a76ef6ebc8fb0ec999189d9f46afb8b9",
+    "upstream_sha256": "c259a1eebf5ad467348c0d246b531895a76ef6ebc8fb0ec999189d9f46afb8b9"
+  },
+  "Bound/Seven.lean": {
+    "source": "Kuprel",
+    "sha256": "1d26422c73206fac37bffa12aeacb0af9341dc63f2ae01a2d273096bd54fd3bb",
+    "upstream_sha256": "1d26422c73206fac37bffa12aeacb0af9341dc63f2ae01a2d273096bd54fd3bb"
+  },
+  "Bound/Signal.lean": {
+    "source": "Kuprel",
+    "sha256": "3ac699373922489f1a45fa2895113fdae0d1bdf5fe03f473f79bdcc6eeb60852",
+    "upstream_sha256": "3ac699373922489f1a45fa2895113fdae0d1bdf5fe03f473f79bdcc6eeb60852"
+  },
+  "Bound/Stars.lean": {
+    "source": "Kuprel",
+    "sha256": "ba4bcb3f398e6aa092edce1c191e673e3dcfb03d8e5672dc9ed0065725b96b88",
+    "upstream_sha256": "ea09ec73542eb677784cd589841f242bef8df560f8ca259c018ff717b6805f21"
+  },
+  "Finite/Blocks.lean": {
+    "source": "Kuprel",
+    "sha256": "0ecc46f57de362a2effc313ceb6afc7103dd4239512049b9523e24a0ef938f42",
+    "upstream_sha256": "0ecc46f57de362a2effc313ceb6afc7103dd4239512049b9523e24a0ef938f42"
+  },
+  "Finite/Local.lean": {
+    "source": "Kuprel",
+    "sha256": "3d67b9d35a2e98a00497fbb27c6c2028c65612aba41c3c5bcb3088164b8e9e20",
+    "upstream_sha256": "3d67b9d35a2e98a00497fbb27c6c2028c65612aba41c3c5bcb3088164b8e9e20"
+  },
+  "Finite/Plan.lean": {
+    "source": "Kuprel",
+    "sha256": "387dd781b76b64f66f6bfc50f0728c3c4003e6f144a193e25036786d5406411f",
+    "upstream_sha256": "387dd781b76b64f66f6bfc50f0728c3c4003e6f144a193e25036786d5406411f"
+  },
+  "Proof/Core.lean": {
+    "source": "Ye",
+    "sha256": "6a8cb9a999b3e9f0e57a9aed391c15e01cd3e7ee2fc4d93e8dcaf473c50e4078",
+    "upstream_sha256": "6a8cb9a999b3e9f0e57a9aed391c15e01cd3e7ee2fc4d93e8dcaf473c50e4078",
+    "file": "proof/model/Core.lean"
+  },
+  "Proof/GolayArmActual.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "3160c080a0da0c7a4e815fdbdf351391add711f273134895b556f737ca1eed27",
+    "file": "proof/branches/GolayArmActual.lean"
+  },
+  "Proof/GolayArmAncestry.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "2f8d07340a147f2f8ced0fad1ef036f7efd53fc2c6ed966b4c800048288ab42f",
+    "file": "proof/branches/GolayArmAncestry.lean"
+  },
+  "Proof/GolayArmBatch00.lean": {
+    "source": "forest",
+    "sha256": "c8e40b30a4f422a70dfcb2fce5c8638da03754128f1bb041c3eb274b83e393f5"
+  },
+  "Proof/GolayArmBatch01.lean": {
+    "source": "forest",
+    "sha256": "d23770f04bd8e7813946517e082e0b66af921558b178078f58ea74b58fe2e513"
+  },
+  "Proof/GolayArmBatch02.lean": {
+    "source": "forest",
+    "sha256": "0b77dfa15b7c51779caa2d06cb7981e60cb81d446f8362cd5175e2136c0841c4"
+  },
+  "Proof/GolayArmBatch03.lean": {
+    "source": "forest",
+    "sha256": "96fe9934cb57418e6fd6d50ef25be30102c6e15be8a2db7ab1a68a54282339f0"
+  },
+  "Proof/GolayArmBatch04.lean": {
+    "source": "forest",
+    "sha256": "a7d3de6cd8ce8ec3a18f7a162ef673291c68abdb0c5fe7e19f4c4e86ed2d1bca"
+  },
+  "Proof/GolayArmBatch05.lean": {
+    "source": "forest",
+    "sha256": "02b893c8afc76997d02c21e652755878566b7f2afe585da9865f526b343f3908"
+  },
+  "Proof/GolayArmBatch06.lean": {
+    "source": "forest",
+    "sha256": "954f1b73f0d8cf94392096ae09a2cc813e00277a8223776b5ee5cb340a71c821"
+  },
+  "Proof/GolayArmBatch07.lean": {
+    "source": "forest",
+    "sha256": "4332504701620895969dda277f6f56f996bb3a83c26f0e8c7466d01d6355c1a0"
+  },
+  "Proof/GolayArmBatch08.lean": {
+    "source": "forest",
+    "sha256": "d2b8c85981b82d97c74e360ad5051adbb74c24668632a6f501ca9d3c06a47efa"
+  },
+  "Proof/GolayArmBatch09.lean": {
+    "source": "forest",
+    "sha256": "a2c6c5804730dc00e29f31e22d83fe0a13d7f44fc08e745785bba057327527c2"
+  },
+  "Proof/GolayArmBatch10.lean": {
+    "source": "forest",
+    "sha256": "8535152363d0b348dbc9ab8c435de4fc447e7139716792ffe9213992a545ad37"
+  },
+  "Proof/GolayArmBatch11.lean": {
+    "source": "forest",
+    "sha256": "6b0641d1ee6c03a305e1e7055fd9c79475a8c90c54bf47416afac5f35b084e69"
+  },
+  "Proof/GolayArmBatch12.lean": {
+    "source": "forest",
+    "sha256": "b002dbe345b2206b0e9084b41367faa784976a5173d20affd7706799a3b33146"
+  },
+  "Proof/GolayArmBatch13.lean": {
+    "source": "forest",
+    "sha256": "c17ac79f170eba8b03714649003dabbd78090a9cafd964e48a12d40e429ad515"
+  },
+  "Proof/GolayArmBatch14.lean": {
+    "source": "forest",
+    "sha256": "a8f02f06dc0123b44378dcfc1161b68ac17a322d3c033781ea4bfb9e9b56a21a"
+  },
+  "Proof/GolayArmBatch15.lean": {
+    "source": "forest",
+    "sha256": "a9b8cfbba1ba57936f9773c38fb7cb452fae67dfff6818c1aa53a9ca5bca1ebc"
+  },
+  "Proof/GolayArmBatch16.lean": {
+    "source": "forest",
+    "sha256": "96e65fa1f9609a83fc1a1d10d1468dabe803b49cf258f2ffacc59c5e21f889e9"
+  },
+  "Proof/GolayArmBatch17.lean": {
+    "source": "forest",
+    "sha256": "99b42691b4ff9b290c9b969a7bfe77f0499e71ce8f7545722a6444f6225ed9ce"
+  },
+  "Proof/GolayArmBook.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "73042c4d4c25e0e8e5b00a7c387cee913a38f121e0cb2e8e182fbd2893c269de",
+    "file": "proof/branches/GolayArmBook.lean"
+  },
+  "Proof/GolayArmCheck.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d4a24015c9490592919d568a273aa1e2f62f6678d7e45d98d1463f49859ef42b",
+    "file": "proof/branches/GolayArmCheck.lean"
+  },
+  "Proof/GolayArmCompare.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "973fbffad136bc15f758142557f875c66048bd27df3924cf67ad723cd1ea697f",
+    "file": "proof/branches/GolayArmCompare.lean"
+  },
+  "Proof/GolayArmCuts.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "684b75bc37c8a43f98137c7bd7ae5807bbf9cf8869cb7f0cfce9277b0eec8d91",
+    "file": "proof/branches/GolayArmCuts.lean"
+  },
+  "Proof/GolayArmDouble.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "bdad5a3aed8c0a9866f01593bf461115e3a6bbb5bf53ae63c700ed302cb0c915",
+    "file": "proof/branches/GolayArmDouble.lean"
+  },
+  "Proof/GolayArmIndex.lean": {
+    "source": "forest",
+    "sha256": "9dd8add104a6761213b09abc65f9beea2f0aad91ea415c7e3bc90c3a7f61a0d4"
+  },
+  "Proof/GolayArmInduction.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d060a2941b17ff8f650d1592f961d1a13438ca94b31c2bcbb1fb4d3a6d32586b",
+    "file": "proof/branches/GolayArmInduction.lean"
+  },
+  "Proof/GolayArmInternal.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "aa657d728ef4dc3efb82ffa3f5fcc77a474c75f24e0a6e6bec92e4e7e56ac772",
+    "file": "proof/branches/GolayArmInternal.lean"
+  },
+  "Proof/GolayArmReject.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "8fb49424bbc74aa893970caac1df1b0e79b5b4ff11959e0a87fc55312f521294",
+    "file": "proof/branches/GolayArmReject.lean"
+  },
+  "Proof/GolayArmRules.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "2839061849e4300b912c77676287f2e4d7a523471a2e582fec2731925d66ef26",
+    "file": "proof/branches/GolayArmRules.lean"
+  },
+  "Proof/GolayArmVector.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "007e2fd169c04709dc6328ce771945d4dff2dd53608a1f6e8a01b97241969ec2",
+    "file": "proof/branches/GolayArmVector.lean"
+  },
+  "Proof/GolayArmWithin.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "3e47082114593a1cdada37db77d69c3302191d634bd5b86a54cf936e50dda3d4",
+    "file": "proof/branches/GolayArmWithin.lean"
+  },
+  "Proof/GolayBellContraction.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "191e8639108cd4438d31752fd707877c404db77b260a64d39ce8ecb1ce47ac6d",
+    "file": "proof/networks/GolayBellContraction.lean"
+  },
+  "Proof/GolayCensusBatch00.lean": {
+    "source": "forest",
+    "sha256": "cf56d3fb0d9244e2bd4e71cfa5b27cced25ab3e288fbc9be432b8f2e75016297"
+  },
+  "Proof/GolayCensusBatch01.lean": {
+    "source": "forest",
+    "sha256": "c8c714881f97ef9dc968bd1a7fcfc12bdfa431e842606dde90a506691d655306"
+  },
+  "Proof/GolayCensusBatch02.lean": {
+    "source": "forest",
+    "sha256": "bbf0a2ddf467c11872135f003f35b38049fef7020c45a69ed8e27fb57596c1f8"
+  },
+  "Proof/GolayCensusBatch03.lean": {
+    "source": "forest",
+    "sha256": "4d2225ebe964be11eac4ba940d2f374a2ed2eafeaaf1f835d84c6ffc22ae2f1e"
+  },
+  "Proof/GolayCensusBatch04.lean": {
+    "source": "forest",
+    "sha256": "531539d0b50db25285e55d013cfe66cef2c433ce0ddbaf4b71ace8d219d8a9c2"
+  },
+  "Proof/GolayCensusBatch05.lean": {
+    "source": "forest",
+    "sha256": "18eeaaf5e23020f67fb48e46c61297226855e78ccfce9d74c23d2903279ce4ff"
+  },
+  "Proof/GolayCensusBatch06.lean": {
+    "source": "forest",
+    "sha256": "6a94e93b372fca612990d4e7b3b43e7c296f065f6be8056ae3f4cc3e75ddb811"
+  },
+  "Proof/GolayCensusBatch07.lean": {
+    "source": "forest",
+    "sha256": "9ce0134ef52332afd00ed92014955a72338b0155a89ec9e7ef11308e3e3983b3"
+  },
+  "Proof/GolayCensusBatch08.lean": {
+    "source": "forest",
+    "sha256": "247ea77640c037b28f3c2bd0e63101fff1450a84c12e6f8b203f8a48f7224a75"
+  },
+  "Proof/GolayCensusBatch09.lean": {
+    "source": "forest",
+    "sha256": "a63750fb118f2576f6173287e924bc59528fe15bb24daa51961474e54c06abd3"
+  },
+  "Proof/GolayCensusBatch10.lean": {
+    "source": "forest",
+    "sha256": "22f38f4ab7951d8f028064e711ad8a64cb07fe79f12bf90c220b0306acf15d02"
+  },
+  "Proof/GolayCensusBatch11.lean": {
+    "source": "forest",
+    "sha256": "2247b64b11a36317e6bdaab9535176820a7782b74aa5ea6dc5826e9609853415"
+  },
+  "Proof/GolayCensusBatch12.lean": {
+    "source": "forest",
+    "sha256": "52581966c80ace7498d854c1bae7e0e42fceef561e4910842f5d68603fe0a9ca"
+  },
+  "Proof/GolayCensusBatch13.lean": {
+    "source": "forest",
+    "sha256": "77d9092cbeadf4d4ad5e3dc996095bd79860c56a1db79a67aaf834f80aa72cdd"
+  },
+  "Proof/GolayCensusBatch14.lean": {
+    "source": "forest",
+    "sha256": "9c67b8bb1d2603a97eaa0c8b078a020d54d76e51e8ea0ada1816b3ddb2e98b76"
+  },
+  "Proof/GolayCensusBatch15.lean": {
+    "source": "forest",
+    "sha256": "361975c4242d5f8f9035d3a3119069be9a37fbe4177c2bf19456e3c0f28cbe02"
+  },
+  "Proof/GolayCensusBatch16.lean": {
+    "source": "forest",
+    "sha256": "10b5d5faf6954e06d6273e0da6a1c3f0c1679d0a6dcbd4dc0288442d716f32c2"
+  },
+  "Proof/GolayCensusBatch17.lean": {
+    "source": "forest",
+    "sha256": "6491f2853a08d6e558989744ba4d7927bef193864f868a603b927cb598d432e4"
+  },
+  "Proof/GolayCensusBound.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "8e64d73f5874641633b5bd6749c3b6268a6a18887c3d866a2440966ac56605a3",
+    "file": "proof/enumeration/GolayCensusBound.lean"
+  },
+  "Proof/GolayCensusCap.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "c4eda1abf27c03f742c434db109f93088437d2d5fda1a7faaf22e4c2c880f714",
+    "file": "proof/enumeration/GolayCensusCap.lean"
+  },
+  "Proof/GolayCensusConclusion.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "b11ae302348e8577dd0b81d343a7e7330f69208734ceeab1bc344aea163127c5",
+    "file": "proof/GolayCensusConclusion.lean"
+  },
+  "Proof/GolayCensusCoverage.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d378ffc8b7f411f73cb5c8b56f6d194d6ae9ff595a39c36a6de8798ad670b887",
+    "file": "proof/enumeration/GolayCensusCoverage.lean"
+  },
+  "Proof/GolayCensusDegrees.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "43be6a5035d741f8020bc1eaaefd6670b86ddf323e97c5be50a082943b8d0004",
+    "file": "proof/enumeration/GolayCensusDegrees.lean"
+  },
+  "Proof/GolayCensusIndex.lean": {
+    "source": "forest",
+    "sha256": "8f6fcb94b586cbdb31dc1f4e51e7280e8a261beb7d01bf1a2df2f01387f310db"
+  },
+  "Proof/GolayCensusMasks.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "908831811f09e82c6ca74fcbb083fd6512d8e306b0802887e3df5ec9913626f4",
+    "file": "proof/enumeration/GolayCensusMasks.lean"
+  },
+  "Proof/GolayCensusOrder.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "93343903f699c4ec1c8da3aaf195b111748144b5ad8da3be78f8944580b02dff",
+    "file": "proof/enumeration/GolayCensusOrder.lean"
+  },
+  "Proof/GolayCensusPacking.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "b04a123cc9954b54c2992a50d7a1b27566e18f95f42d2b47f202ee61aae6cad7",
+    "file": "proof/enumeration/GolayCensusPacking.lean"
+  },
+  "Proof/GolayCensusPages.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "a5330a7968b8f750d0234f9c45fcf3c1ba4653b9cef618133c1ffed998135e8f",
+    "file": "proof/enumeration/GolayCensusPages.lean"
+  },
+  "Proof/GolayCensusPrefix.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "017a7c0d62c9699cfa128144ae87aadcd0ad72fcf8172281ad7bac71c19f59d3",
+    "file": "proof/enumeration/GolayCensusPrefix.lean"
+  },
+  "Proof/GolayCensusReduction.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "a88ba28e25ea64364d57725d41513e44be38814ce9e999d1c4f722db6269c4c7",
+    "file": "proof/enumeration/GolayCensusReduction.lean"
+  },
+  "Proof/GolayCensusSlack.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "c7c17e91a989abfaced438e203d6328e778c39de38c18e419ca09331ac408dfd",
+    "file": "proof/enumeration/GolayCensusSlack.lean"
+  },
+  "Proof/GolayCensusTable.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "5676c1f32a1b63542bb7266cc6fdaa76142f17a514f75407c7eaa6b0117d8c24",
+    "file": "proof/enumeration/GolayCensusTable.lean"
+  },
+  "Proof/GolayCensusWalk.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "8a30ec2ac5d57e2538c972fbe99a9b85d76535a96cf822cd8c993de1ba6b1fe1",
+    "file": "proof/enumeration/GolayCensusWalk.lean"
+  },
+  "Proof/GolayCherryCut.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "e4a3f1b52506829b7bbc7c0d720b97acafca119498a0170a9c293147c327c788",
+    "file": "proof/support/GolayCherryCut.lean"
+  },
+  "Proof/GolayCherryExamples.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f0ce814d7ee0926f0e7e336d9d23d50cdcc134fd888a9b3e9a61765227e3b682",
+    "file": "proof/support/GolayCherryExamples.lean"
+  },
+  "Proof/GolayCherryOrbit.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "addc271180a4faeac1e30829c0ae9c775010ee54dc394b2e0c90d914bc290164",
+    "file": "proof/support/GolayCherryOrbit.lean"
+  },
+  "Proof/GolayCircuitCoreBound.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "c33bfb303e514041a72d51c08c34e346ac202cfe1b2497514e915fe66e1c40e9",
+    "file": "proof/networks/GolayCircuitCoreBound.lean"
+  },
+  "Proof/GolayCircuitCuts.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "8b2d9bc01990b3a1a87d52dfe405c8225adfd2c620b162bca5947ad06ac31bae",
+    "file": "proof/networks/GolayCircuitCuts.lean"
+  },
+  "Proof/GolayCircuitGraph.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "87275670beffe2dac9cd889c8b4b7506fc02cf2ae77b1f6d43eb697aa191cfbd",
+    "file": "proof/networks/GolayCircuitGraph.lean"
+  },
+  "Proof/GolayComponents.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f89cf6554c271fca620bc74cab524c0e7b4d5237285484bdfa7f1f9b1c117529",
+    "file": "proof/forests/GolayComponents.lean"
+  },
+  "Proof/GolayCorePorts.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f3a63d1214a73a81e4fdeaae798b2a11d65e565e8ddca80577eebcc7235bd4e6",
+    "file": "proof/networks/GolayCorePorts.lean"
+  },
+  "Proof/GolayCutBoard.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "4912d2142ff5908351f74ca537e15748990e592272f70b63a6714fdead7b466d",
+    "file": "proof/forests/GolayCutBoard.lean"
+  },
+  "Proof/GolayCutCube.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "6d4ab324471ae53fd035af3cc49cef17ed2a9bd71886d6f425162634daccf983",
+    "file": "proof/forests/GolayCutCube.lean"
+  },
+  "Proof/GolayCutStatistics.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d584f6dc9fedf4f0baf105a4e2ac9e87154570add86ceec525acd8df1256c746",
+    "file": "proof/forests/GolayCutStatistics.lean"
+  },
+  "Proof/GolayDepth5Bounds.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "e291ee08fdb3b1b974169d525ba2a08450086921936461e8a85d1bf1f93d6a1e",
+    "file": "proof/support/GolayDepth5Bounds.lean"
+  },
+  "Proof/GolayDepth5Bounds2.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "ee324f335bae912f155acb62c40fe1110db20c623aef2ecda54dcb11f750205e",
+    "file": "proof/support/GolayDepth5Bounds2.lean"
+  },
+  "Proof/GolayEndPaint.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "a4c8cf9743234ce720a1fd386d6dfecaec34d1b7bc1fc25fd3c8a90e007e5bbc",
+    "file": "proof/forests/GolayEndPaint.lean"
+  },
+  "Proof/GolayEndTags.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "2278cf364e4f7ac2818c11bfec4b5265d67575b01c75e1abfcf8bf59f37a1b93",
+    "file": "proof/forests/GolayEndTags.lean"
+  },
+  "Proof/GolayFiniteDecision.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "0a1c6b24e9111c8e65077934f40515eacdf1675e83d5a1f936197ebee551e0b4",
+    "file": "proof/support/GolayFiniteDecision.lean"
+  },
+  "Proof/GolayForestBound.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "11a58dc5234d668df81cd47259fa9595e006c90f0e2d778b9e482949be5945c6",
+    "file": "proof/forests/GolayForestBound.lean"
+  },
+  "Proof/GolayForestCounts.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "252797dad52ee25ae6901f6cb4f60d896a8c1fb35944e259981e702224e262f3",
+    "file": "proof/forests/GolayForestCounts.lean"
+  },
+  "Proof/GolayForestCover.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "e522842555e3b62faee7bc38ddc579dc13882279cb13433cc2e661d15d5dc7e8",
+    "file": "proof/forests/GolayForestCover.lean"
+  },
+  "Proof/GolayForestEnumeration.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "b3b7e5d34087dac4d3e6f135094b5a327d929dd006376f8e7af08d80bd5943b5",
+    "file": "proof/forests/GolayForestEnumeration.lean"
+  },
+  "Proof/GolayForestProfiles.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "4dc29c7a1ec28b516892fda16e29af9ef5a47fa9e8ef8aa6d67fa8ebbeb22a3d",
+    "file": "proof/forests/GolayForestProfiles.lean"
+  },
+  "Proof/GolayFourLeg.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d39102e037b6f75c4130af3e295da600cc8d464c094fff6a9b47cb2c07aae1f0",
+    "file": "proof/networks/GolayFourLeg.lean"
+  },
+  "Proof/GolayHeptadCoreBound.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "813927aad9656a78f561cf38d1787498eb21ed0447e6a9ea9183bd6770554878",
+    "file": "proof/networks/GolayHeptadCoreBound.lean"
+  },
+  "Proof/GolayHeptadTables.lean": {
+    "source": "stars",
+    "sha256": "7806fbbb19148cbbbfb663c76e224087d24aca3ed860e765509d5d3a6d6bd846"
+  },
+  "Proof/GolayIsotropic.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "116bc1358f931579125ca386aaedc62367222901e450659f0237cfabedb296c4",
+    "file": "proof/networks/GolayIsotropic.lean"
+  },
+  "Proof/GolayJointCapacity.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "5f698ee7de496915c3820ccffabbcbe4547e3ec8b4cdab418ad13863f8162ac2",
+    "file": "proof/rank/GolayJointCapacity.lean"
+  },
+  "Proof/GolayLightconeBounds.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "ced233c458828c139acd50b20c69d194a44c643da33afd7b0dc20c381e342f7d",
+    "file": "proof/support/GolayLightconeBounds.lean"
+  },
+  "Proof/GolayLimbLabels.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "09a4d4f762cc479940d8c58f9acbafda8e1ab93152a2de33599ed3545e010744",
+    "file": "proof/forests/GolayLimbLabels.lean"
+  },
+  "Proof/GolayLocalTensors.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "2988e6d554ade8c72d75e785d0590c1a93c8edabbd05e15f22abfd149c4f6a8b",
+    "file": "proof/networks/GolayLocalTensors.lean"
+  },
+  "Proof/GolayMarkedPaths.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "b5826bb17a48045094bd6b46244139dbab599ea0490bd534b56db424ce55911e",
+    "file": "proof/networks/GolayMarkedPaths.lean"
+  },
+  "Proof/GolayMinimumCore.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "7291edecdbcd397148505421c7a1b6446f6eef7f3090aa4f85853f70fc4cdb6b",
+    "file": "proof/networks/GolayMinimumCore.lean"
+  },
+  "Proof/GolayNetworkCapacity.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "1b8ee354b5d3fb5c9012fec128b21459ec9bb5f3ab0ac6ae0c28142857693148",
+    "file": "proof/networks/GolayNetworkCapacity.lean"
+  },
+  "Proof/GolayOmission.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f88830bb3af29cbc072909e6d78cfb4df12d180057e0b040b02221e4739e92a5",
+    "file": "proof/rank/GolayOmission.lean"
+  },
+  "Proof/GolayOrder26.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "2a865120e4314d0aebcb19c674b8d13eba7bf7ee2484077bced6f31a57bd1a5a",
+    "file": "proof/networks/GolayOrder26.lean"
+  },
+  "Proof/GolayOverlapActual.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "efd44ce8cd90521c8db35083564bba00c7fb42085d7f04231d00071fd33eed85",
+    "file": "proof/overlaps/GolayOverlapActual.lean"
+  },
+  "Proof/GolayOverlapBranches.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "2b12e6fe626a74773f388fecc8b58a41b650014180f0b955ec4557df63bb3c3c",
+    "file": "proof/overlaps/GolayOverlapBranches.lean"
+  },
+  "Proof/GolayOverlapCentre.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "30a76ece4160df5a2ac7a2ab989dd2d98da957a8462b764fcdcabb18504e2b99",
+    "file": "proof/overlaps/GolayOverlapCentre.lean"
+  },
+  "Proof/GolayOverlapClaims.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "498b1ceb99d8ba635aae27c5b7fac46db6ff6b372d9e8dfdaaab7b8a7e4b5251",
+    "file": "proof/overlaps/GolayOverlapClaims.lean"
+  },
+  "Proof/GolayOverlapCross.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "707374fe6e5857b3c1af5214f2614bbd4a8114f6ce40fe668541ca107af60184",
+    "file": "proof/overlaps/GolayOverlapCross.lean"
+  },
+  "Proof/GolayOverlapCuts.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "3cb5b5d3cc37bf574e40e3513ca478bcf3ada5772c14593397d0f94e11cab332",
+    "file": "proof/overlaps/GolayOverlapCuts.lean"
+  },
+  "Proof/GolayOverlapData.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f30a966154ff26dadd1806c04121974a2c261b598c2eeed118a0897dbc466b02",
+    "file": "proof/overlaps/GolayOverlapData.lean"
+  },
+  "Proof/GolayOverlapDomain.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f9f4e60cbaa1ab5bfcc50554c708b846d0b43e32684b4231735444b79caa187b",
+    "file": "proof/overlaps/GolayOverlapDomain.lean"
+  },
+  "Proof/GolayOverlapFast.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "c167cca246fd653b100efbc8ff0af1893ae4eed9ade9696c6632cb1d29019d5d",
+    "file": "proof/overlaps/GolayOverlapFast.lean"
+  },
+  "Proof/GolayOverlapLaws.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "b710a6e245cd13d401d70a3e26055e7673a049e5c070889e9df5e2fc6dc86085",
+    "file": "proof/overlaps/GolayOverlapLaws.lean"
+  },
+  "Proof/GolayOverlapPool.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "4d8fea68249f9d811b07696437f29ee24535858cce410227ba76ca3d87717d33",
+    "file": "proof/overlaps/GolayOverlapPool.lean"
+  },
+  "Proof/GolayOverlapRelations.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "54e2e2ba594839090a506c8a43ebf6c5d8ff96ac0191f9794b1b05d7b0db270e",
+    "file": "proof/overlaps/GolayOverlapRelations.lean"
+  },
+  "Proof/GolayOverlapRootTrace.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f7c77bcec9550b407f462453a3991b3b4d2bb05cc2ab5f7061f3f1a0d70b5685",
+    "file": "proof/overlaps/GolayOverlapRootTrace.lean"
+  },
+  "Proof/GolayOverlapRoots.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "f45da325d32998bcade4ea2963d92a3ce3f9db5a16f690c3b471e3e0107ebe53",
+    "file": "proof/overlaps/GolayOverlapRoots.lean"
+  },
+  "Proof/GolayOverlapSound.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "5fa2b7e0eef267480549a8caea65927762b60e53c98336321819a0a20d3d9c4a",
+    "file": "proof/overlaps/GolayOverlapSound.lean"
+  },
+  "Proof/GolayOverlapSplit.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "3ec6a86594c32dcdf1158b69d233b5de2ac5da0b4e33ba7a2952a7f02368c1b1",
+    "file": "proof/overlaps/GolayOverlapSplit.lean"
+  },
+  "Proof/GolayOverlapTests.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "e014d010267c16930a161d1dfe1f244ce2c41f60410bacf1f5d98fde7b38da47",
+    "file": "proof/overlaps/GolayOverlapTests.lean"
+  },
+  "Proof/GolayOverlapTrace.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "6a2b35359cce3ee0491c22996912949df97157f511d80dd2db7cab0c24fbed10",
+    "file": "proof/overlaps/GolayOverlapTrace.lean"
+  },
+  "Proof/GolayPairRelabel.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d4ae5252cbd64b6046f2b712c5ccf87374bf8ed4c2107db0812010b5770d7b64",
+    "file": "proof/forests/GolayPairRelabel.lean"
+  },
+  "Proof/GolayPairedCounts.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "61dd1896327dc361562db93b45b603cbe82b1c20ffd8f637022bde4c87b4a299",
+    "file": "proof/enumeration/GolayPairedCounts.lean"
+  },
+  "Proof/GolayPivotCover.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "bf022305a1d6f89b5bebfe17492a67052d2fb43e597dc827632cb7ac99677441",
+    "file": "proof/rank/GolayPivotCover.lean"
+  },
+  "Proof/GolayPool000.lean": {
+    "source": "forest",
+    "sha256": "18a1ca94c52b99a55977bb769efc647c630b607ab2445729d35f12c7a3135a37"
+  },
+  "Proof/GolayPool001.lean": {
+    "source": "forest",
+    "sha256": "c8878f93773937978a56bee7251a31bc4a26baccb26a6a9363cd2049c227f6d5"
+  },
+  "Proof/GolayPool002.lean": {
+    "source": "forest",
+    "sha256": "0b24eb3bf69ef3c936122b4163ba490508846796d0a366a08cd4146a3b20be7e"
+  },
+  "Proof/GolayPool003.lean": {
+    "source": "forest",
+    "sha256": "bf8c832984c8fa66b61bab38999a1bd581077a7159b5a74b1e3c027bfb976164"
+  },
+  "Proof/GolayPool004.lean": {
+    "source": "forest",
+    "sha256": "6d1808d20767bccc7aa5cb77df7e321718400bc2cb83635160ae75f626533c29"
+  },
+  "Proof/GolayPool005.lean": {
+    "source": "forest",
+    "sha256": "fa254f16e71d8ca8c7eca24e8ba15a6969369325dd8c2898c965b5db492175c1"
+  },
+  "Proof/GolayPool006.lean": {
+    "source": "forest",
+    "sha256": "77edfd9b69d3e3cb7272cc918b0f06fddf61c5ddda285b0935b3c88da2118ae9"
+  },
+  "Proof/GolayPool007.lean": {
+    "source": "forest",
+    "sha256": "d70ba985beea7805eab4d85a1cb414ed63db15e1ec195f782dfa13983915ffb1"
+  },
+  "Proof/GolayPool008.lean": {
+    "source": "forest",
+    "sha256": "07037655c71c6d50d32f701738e89e2c01a3d5be3fc6570ac0dcd4f6b216a835"
+  },
+  "Proof/GolayPool009.lean": {
+    "source": "forest",
+    "sha256": "cacd3b277d20df7e0688240ec611021a98e8cd84ae78f279700d3df9c0ff56ff"
+  },
+  "Proof/GolayPool010.lean": {
+    "source": "forest",
+    "sha256": "158791cc0bf01960b0e898365bd6b6f2dceeb312b539517bab3589a595f31d51"
+  },
+  "Proof/GolayPool011.lean": {
+    "source": "forest",
+    "sha256": "b1f3ee3acdd4299c2ad4237dbae76b6e531851d15384a8e4ee4e739d875972cb"
+  },
+  "Proof/GolayPool012.lean": {
+    "source": "forest",
+    "sha256": "a6b27c7299d5d33753737e1c45eba908c7d550469a144d3c8b91367c39ce2707"
+  },
+  "Proof/GolayPool013.lean": {
+    "source": "forest",
+    "sha256": "b1379bd076d42025f504a7aacf584261de0dee1ae8545171a5c4e0d55748689a"
+  },
+  "Proof/GolayPool014.lean": {
+    "source": "forest",
+    "sha256": "b1c374e6a6a907cf7d068dee8c9322821d5fbfed61ebbb66e37fb8d44c5354c7"
+  },
+  "Proof/GolayPool015.lean": {
+    "source": "forest",
+    "sha256": "7e42721d1afb7bf8a8add979a6a220b6e14d928cd432d26df9ed6e50d20f88a0"
+  },
+  "Proof/GolayPool016.lean": {
+    "source": "forest",
+    "sha256": "79d4384df25c77713d0fbb9c2ac853dada791e309ebc91fd6927b24bb8af9246"
+  },
+  "Proof/GolayPool017.lean": {
+    "source": "forest",
+    "sha256": "631b3220d84569e5ef1b6ab4b2887b13ce45a0361ac99ec8ce107ac187bc2fab"
+  },
+  "Proof/GolayPool018.lean": {
+    "source": "forest",
+    "sha256": "4fafa963a505d564e7164a3aeea8951b3e7440bf4043140266efd05b22bae9d0"
+  },
+  "Proof/GolayPool019.lean": {
+    "source": "forest",
+    "sha256": "151fc971d95e240bfad3e0aa2f0402688924079d3fd69ad6341b48b385df3898"
+  },
+  "Proof/GolayPool020.lean": {
+    "source": "forest",
+    "sha256": "9d6829867a569519d03d83b900566833c5f3bd68aa3278f65e309059a3262e65"
+  },
+  "Proof/GolayPool021.lean": {
+    "source": "forest",
+    "sha256": "75ed6c101d1d67baca61637899e9a02fd00c7f6acaa78250608171e8bc4036b1"
+  },
+  "Proof/GolayPool022.lean": {
+    "source": "forest",
+    "sha256": "69a137559ffb5b8c43c5d4860ae9e2941c731ea851651e65d51042e726f5f8e9"
+  },
+  "Proof/GolayPool023.lean": {
+    "source": "forest",
+    "sha256": "e1449d232846b0b679b0ae4e055de73caad8b673b736533d761d07a6ed32cfb4"
+  },
+  "Proof/GolayPool024.lean": {
+    "source": "forest",
+    "sha256": "429309e5d8654d660be6758cb3c1de8c3fb3cfeed1a11b0d26cc9641498d8f2d"
+  },
+  "Proof/GolayPool025.lean": {
+    "source": "forest",
+    "sha256": "4fced3abf5b18efb907d6fecdcd12c63e0fc836902586f7d8626b61da1f6b4d3"
+  },
+  "Proof/GolayPool026.lean": {
+    "source": "forest",
+    "sha256": "87a666af9316aeee8bd11f6899b253253456cb6ca0e434281e9a5e6e07ac77a4"
+  },
+  "Proof/GolayPool027.lean": {
+    "source": "forest",
+    "sha256": "a1052626de98273faf2533efb8cfc81375821f642a2c444b0c1a44336318b8d6"
+  },
+  "Proof/GolayPool028.lean": {
+    "source": "forest",
+    "sha256": "ee3f84dcb4deb93fa5187b5d390eeec6e9254c60ff59337c48e714b7cedb6075"
+  },
+  "Proof/GolayPool029.lean": {
+    "source": "forest",
+    "sha256": "93f6d5fa32ce96c2a7f61bb8044da1724667705c3d9f2d2157df0948201e452c"
+  },
+  "Proof/GolayPool030.lean": {
+    "source": "forest",
+    "sha256": "c5166b39620fc6ccf57c194d950947cd744c50e627a41de7635d39c7f49cea2e"
+  },
+  "Proof/GolayPool031.lean": {
+    "source": "forest",
+    "sha256": "800ae1dc27226f9b18632d77af429b07a83020911ce09c569854dcd902108e75"
+  },
+  "Proof/GolayPool032.lean": {
+    "source": "forest",
+    "sha256": "62bbdae501cec4271eeda0b74c90f7e9908bdf9491ad16c5b95cec90bed721d1"
+  },
+  "Proof/GolayPool033.lean": {
+    "source": "forest",
+    "sha256": "ceb222162b796de3dff1605751be8a626dc4e8ab4e1f27449d49a3b554d7bb5e"
+  },
+  "Proof/GolayPool034.lean": {
+    "source": "forest",
+    "sha256": "804e4439f4042a82916400e877a8136c5143332a22b804a23e294570084c3ecd"
+  },
+  "Proof/GolayPool035.lean": {
+    "source": "forest",
+    "sha256": "b77bf0f51693d6352580ea84c3f7c39b2e087bb049af8949ef6b4098e517d764"
+  },
+  "Proof/GolayPool036.lean": {
+    "source": "forest",
+    "sha256": "5612df0ac4e63b382ec013b0dbbba7a283eb8256cc3095997e922ddf8909e729"
+  },
+  "Proof/GolayPool037.lean": {
+    "source": "forest",
+    "sha256": "3cdc9c3b9fb9690d2c50259449c04ad21a1b52ed3eed0e4c834e784289e9276c"
+  },
+  "Proof/GolayPool038.lean": {
+    "source": "forest",
+    "sha256": "bd24dfa2af324e554d9d317ddb25ac61d9a2e41851b33898881dc7698c1a2fad"
+  },
+  "Proof/GolayPool039.lean": {
+    "source": "forest",
+    "sha256": "d4e31e9be66d36e2eee56f919bddfc8c09eb298dff0e530b754fe131ce80eda7"
+  },
+  "Proof/GolayPool040.lean": {
+    "source": "forest",
+    "sha256": "22dce2b0e1be1bf3699c1d195a94c489db01e81a6b8423f13ecd99098942b789"
+  },
+  "Proof/GolayPool041.lean": {
+    "source": "forest",
+    "sha256": "ec8ba0cff3da43a858cbcc7929980d4aeadfd7cb097a4b1fdecc06b9b3f89b91"
+  },
+  "Proof/GolayPool042.lean": {
+    "source": "forest",
+    "sha256": "aafb29f7784108fbd36ae918d04c25a127d69f8f68a27c7103e9230a8baca7fb"
+  },
+  "Proof/GolayPool043.lean": {
+    "source": "forest",
+    "sha256": "6ca3b68fe436ae15025579ac48bb594e1e12230c9651b21701943bbdb01a8b5f"
+  },
+  "Proof/GolayPool044.lean": {
+    "source": "forest",
+    "sha256": "3cdcb8b373146875cb51334933a8097afea82ae73c4a8ebe440c0f621e6e5294"
+  },
+  "Proof/GolayPool045.lean": {
+    "source": "forest",
+    "sha256": "aebd02a02af4136d723e4bc81615aed3ef1ff2b80a6c8bd91f3cdc74784da38b"
+  },
+  "Proof/GolayPool046.lean": {
+    "source": "forest",
+    "sha256": "3a3490a7c4af56daf68543b004a8e176783f3c744ba6da9a22d0f6fdd0260277"
+  },
+  "Proof/GolayPool047.lean": {
+    "source": "forest",
+    "sha256": "b1096041ce07b29aa14f527ab40224db5e1bf19d9b15e558a575dce7bc393f91"
+  },
+  "Proof/GolayPool048.lean": {
+    "source": "forest",
+    "sha256": "76d6a8b57921cd314b12cfd80363b70ddd17daf3fcea07cbcdbc65d163bdef8f"
+  },
+  "Proof/GolayPool049.lean": {
+    "source": "forest",
+    "sha256": "213436f996c3188b6f3fc09770fbd6719e71263e0c1a102539ca63caff4438f5"
+  },
+  "Proof/GolayPool050.lean": {
+    "source": "forest",
+    "sha256": "b33d56746217ccaf8c5ff520d913e943c377b49f209255e46b82b8dee22ce3c2"
+  },
+  "Proof/GolayPool051.lean": {
+    "source": "forest",
+    "sha256": "aea4bb969cc2ba8146b04b448f25fd0de2219507d8a19d0aaae6c83ec2076992"
+  },
+  "Proof/GolayPool052.lean": {
+    "source": "forest",
+    "sha256": "367d85fba06f0d1653795b56c536a89a201bf4df70bbe99b865a4d5cb5f70e10"
+  },
+  "Proof/GolayPool053.lean": {
+    "source": "forest",
+    "sha256": "fb89cc4ff71fb7a05314f0e6a73d2f467ddca5852b10384c3af5b2642659a0c6"
+  },
+  "Proof/GolayPool054.lean": {
+    "source": "forest",
+    "sha256": "a6dc15d1b8eb317db05a2cea0bf867fd5dbd9f51f1efde64daac4d55f627e9b7"
+  },
+  "Proof/GolayPool055.lean": {
+    "source": "forest",
+    "sha256": "b9d1e12e569c926e9529cf22f576d6ea0b8992ed7f1edede87656b1e2fd335df"
+  },
+  "Proof/GolayPool056.lean": {
+    "source": "forest",
+    "sha256": "24ccad41905f496d4f041ba8a1704ff0b92dfbbdce5ce90831f8a7f6e630bec2"
+  },
+  "Proof/GolayPool057.lean": {
+    "source": "forest",
+    "sha256": "f234c10f3339471b4d7b39c267b14e2d5b61086c17a31cdd973e5cc344f4b2c3"
+  },
+  "Proof/GolayPool058.lean": {
+    "source": "forest",
+    "sha256": "3bd39ae6fa7d2227889cc58b45630430aa662302fcc149fa00e12125e129de9a"
+  },
+  "Proof/GolayPool059.lean": {
+    "source": "forest",
+    "sha256": "a96b86920187c145265dfc0b0ce5badf8c8f5569e2f72a1697032489f53434e6"
+  },
+  "Proof/GolayPool060.lean": {
+    "source": "forest",
+    "sha256": "5e9b4b4d13a13216fc722232fd0e120820886135da454e746aed59db741ccf4c"
+  },
+  "Proof/GolayPool061.lean": {
+    "source": "forest",
+    "sha256": "3a5ee207ceec9b37591947289b0ab46408a6a80b986798f15cd41526bba12dc9"
+  },
+  "Proof/GolayPool062.lean": {
+    "source": "forest",
+    "sha256": "4690abf92f25c7cc43fb9fdada0d850f733ac69b60ea4b85beac81e4bc43cc00"
+  },
+  "Proof/GolayPool063.lean": {
+    "source": "forest",
+    "sha256": "2985cb022a9338c1182d5f6d67be0e1f0960612647f9d62982a68465f035fcb2"
+  },
+  "Proof/GolayPool064.lean": {
+    "source": "forest",
+    "sha256": "50fdeafa2f3c546ce4945eb2af138d7d116d8d65ce500835fe7ed9ccf0bbdf7c"
+  },
+  "Proof/GolayPool065.lean": {
+    "source": "forest",
+    "sha256": "d73a0057ec0b97494ec7c0bcace73853749026cc2fcac15085c2d6b6ac6f1385"
+  },
+  "Proof/GolayPool066.lean": {
+    "source": "forest",
+    "sha256": "3e08a351d67954ac362f05ef50af41b9c09ad3f611adc18fa47e5293d6bed00d"
+  },
+  "Proof/GolayPool067.lean": {
+    "source": "forest",
+    "sha256": "de9f96425fced95c3cc206dea2df4246885e3d61f5e16ed86506d66604f6dff0"
+  },
+  "Proof/GolayPool068.lean": {
+    "source": "forest",
+    "sha256": "773568c7ebc50695dd129837e07e6328272f162eb730df9b47f4af4dcca821fe"
+  },
+  "Proof/GolayPool069.lean": {
+    "source": "forest",
+    "sha256": "50428402a9d3cc9e27ed8d45b4df4660bf097d5237c1b3a488dd31533759a934"
+  },
+  "Proof/GolayPool070.lean": {
+    "source": "forest",
+    "sha256": "9c76e6a6759ccfde6b14d3bd8eeb882d11d947c44e422133cb3736721ed1fec4"
+  },
+  "Proof/GolayPool071.lean": {
+    "source": "forest",
+    "sha256": "9b479b0195fac5594559b33df419fd9e199e024c3ade4fd254440060809ed274"
+  },
+  "Proof/GolayPool072.lean": {
+    "source": "forest",
+    "sha256": "1916dea58686ee01cb43b99e4403efd2b97d2cfd64639dc493d9419e4610b706"
+  },
+  "Proof/GolayPool073.lean": {
+    "source": "forest",
+    "sha256": "2c4e5939e422f99f44f7083ccc6d966bc1599968ef9af9d697e1a6bb45d09c9c"
+  },
+  "Proof/GolayPool074.lean": {
+    "source": "forest",
+    "sha256": "4d9fbb43ab160d271489c9417f87fbe201e92c04c5db7d1598de5931b6a1b1b1"
+  },
+  "Proof/GolayPool075.lean": {
+    "source": "forest",
+    "sha256": "7ffe7d928a0da8140dc7f199227e9b9afadec17bcfbb048067f772dd756ee940"
+  },
+  "Proof/GolayPool076.lean": {
+    "source": "forest",
+    "sha256": "a0854298654449767005d4b9afb304b9d452395593a425fae973732a9540ec33"
+  },
+  "Proof/GolayPool077.lean": {
+    "source": "forest",
+    "sha256": "64121387d1e9c96b75b64a7035fd533a9408299896a0089d75dbeb0163806121"
+  },
+  "Proof/GolayPool078.lean": {
+    "source": "forest",
+    "sha256": "d524c6cbd386627ba8d401346ccb9cebf2938faae8751b4205c03b9d14419f34"
+  },
+  "Proof/GolayPool079.lean": {
+    "source": "forest",
+    "sha256": "b91cb219d0847d52dc7d33243f3584e670f3b216d3d345787e176557ef756001"
+  },
+  "Proof/GolayPool080.lean": {
+    "source": "forest",
+    "sha256": "dac611c587155fd7212d2a24099c570bfffeca02a00045376b50f3b7ecb0a9d1"
+  },
+  "Proof/GolayPool081.lean": {
+    "source": "forest",
+    "sha256": "2aaaebd701a3dfe81094acbba6a09fb394bd06c5ede98c33229564d8c9239847"
+  },
+  "Proof/GolayPool082.lean": {
+    "source": "forest",
+    "sha256": "065e1af778143ea1fd3834d04d6551d59b69830320fda83f255d9600c60c25d8"
+  },
+  "Proof/GolayPool083.lean": {
+    "source": "forest",
+    "sha256": "9a6e0e06a059b409545cdf0db3ab730a8cd37f0d81d48d59796ce7d087ceaa07"
+  },
+  "Proof/GolayPool084.lean": {
+    "source": "forest",
+    "sha256": "b1f377a56109b98e71f4139314341c36ddce87a757d1fb9e20d81513218c7683"
+  },
+  "Proof/GolayPortCode.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "8756626b48c76353ef766e6d0bbf4abe72db22dc3f39bab8e5ae9e610cc554ce",
+    "file": "proof/rank/GolayPortCode.lean"
+  },
+  "Proof/GolayR3RankBounds.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "af0a16992a5b6576dec98a547b5a37dc741d9c296c2b07ad25ee655fb69b888d",
+    "file": "proof/support/GolayR3RankBounds.lean"
+  },
+  "Proof/GolayRankCaps.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d114fbe9f0fda787fb74351614c64520655a923d78528f6d728f431ffaadad45",
+    "file": "proof/rank/GolayRankCaps.lean"
+  },
+  "Proof/GolayRankFloor.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "37e942db77e39f3f7234e28b4078fa9e3a5c700292a373ca53772e5c3fa3a565",
+    "file": "proof/rank/GolayRankFloor.lean"
+  },
+  "Proof/GolayRouteColors.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "0e88a1b3b211f04c1c156a9a4ae448893bb79bcfc66bb75d12c8efad8590af84",
+    "file": "proof/rank/GolayRouteColors.lean"
+  },
+  "Proof/GolaySaturation.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "84c78aa30868a53df7fdc78bcf649533f5afcd57daafdde946c4e6a437f338a6",
+    "file": "proof/networks/GolaySaturation.lean"
+  },
+  "Proof/GolayTensorNetwork.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "72f3d7dd4d873f4529e82793d26358dba5791b26bc3246254c563b370418122b",
+    "file": "proof/networks/GolayTensorNetwork.lean"
+  },
+  "Proof/GolayTensorPhases.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "d1c5c23f180eed5a0146f93d2d1d14401ddef5be4974e7275bcd905e8b247d4f",
+    "file": "proof/networks/GolayTensorPhases.lean"
+  },
+  "Proof/GolayTensorSurgery.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "7416d766ca5477fbc973bc137f8ebf13610d6562d08998e9d174abb7643bf283",
+    "file": "proof/networks/GolayTensorSurgery.lean"
+  },
+  "Proof/GolayTerminalCoreBound.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "3187bfcd70aa771a6acbb00e318f5199a49e9ca6ce6a0402805432d147c7da85",
+    "file": "proof/networks/GolayTerminalCoreBound.lean"
+  },
+  "Proof/GolayTrace000.lean": {
+    "source": "forest",
+    "sha256": "590dd86bb9140fd2ffabec0d35785f8d8b8bd58104fa7baddc58fefeac722180"
+  },
+  "Proof/GolayTrace001.lean": {
+    "source": "forest",
+    "sha256": "e4d7e91b20f7b48e487b04e13337134bf11f12cee2530c83a30e1fe64440bc97"
+  },
+  "Proof/GolayTrace002.lean": {
+    "source": "forest",
+    "sha256": "e9695bb63b1ab2d2398b84ac9163743782c54589ebbfd87e5b121b1e1d6d0d75"
+  },
+  "Proof/GolayTrace003.lean": {
+    "source": "forest",
+    "sha256": "c4af52a4039c7715e0c8e2970c6c2add0a63dddb83f1172bfcca6e3c970c1cfb"
+  },
+  "Proof/GolayTrace004.lean": {
+    "source": "forest",
+    "sha256": "fae3647ba54a9f7c17750a73ee6f39b23bcf6fe73757bf25302784f2e72e8895"
+  },
+  "Proof/GolayTrace005.lean": {
+    "source": "forest",
+    "sha256": "6636b68271515849be1c9f4801fc92358164e37467086e60b4d006ab7c07de81"
+  },
+  "Proof/GolayTrace006.lean": {
+    "source": "forest",
+    "sha256": "13fa3e7205da9a71b0e151fd28eb0e44b3d30091525ffdb7a07589c2dd6b4883"
+  },
+  "Proof/GolayTrace007.lean": {
+    "source": "forest",
+    "sha256": "386d588d04a3e713b6049ff0702b972a216043eaa293977e2dcc3436d1f54ca4"
+  },
+  "Proof/GolayTrace008.lean": {
+    "source": "forest",
+    "sha256": "ec4c21849e9ed05d13c32d0a90ddf010ae9ceffe8ef29d22a9b9081efda97b30"
+  },
+  "Proof/GolayTrace009.lean": {
+    "source": "forest",
+    "sha256": "0fbf0ad7a4d5f1cad4421c6a15598ce37e31ad848cd228ac4236dd4c506662f6"
+  },
+  "Proof/GolayTrace010.lean": {
+    "source": "forest",
+    "sha256": "0082e99739ddc355060f3fb869178d8c0387e8540bd65753bbb56d149286a7c5"
+  },
+  "Proof/GolayTrace011.lean": {
+    "source": "forest",
+    "sha256": "39305dd4cf64e362b1cb6563cf4752a91f1d3ed7f23564c8134db1551a9d6b7b"
+  },
+  "Proof/GolayTrace012.lean": {
+    "source": "forest",
+    "sha256": "2c32ce42b5f16d8f56709ea74f4b743622c64b7750de5df7e3ef69516919e210"
+  },
+  "Proof/GolayTrace013.lean": {
+    "source": "forest",
+    "sha256": "00341961d1fbda42fbc3e51729625f0e0bbcb8d061cc7dbbee3cdbe188635a5e"
+  },
+  "Proof/GolayTrace014.lean": {
+    "source": "forest",
+    "sha256": "1350ba0f62ec6bdc24b881fdb06d06ad2c003e40bb84be14b1ad882fef797907"
+  },
+  "Proof/GolayTrace015.lean": {
+    "source": "forest",
+    "sha256": "29da7b418ca5437f2951982a2057a45ecacbf34850a5d91d11b93f8151052d58"
+  },
+  "Proof/GolayTrace016.lean": {
+    "source": "forest",
+    "sha256": "2599958ff97274cf9b1224597fa99ce4f19bfa99a5df17a82e2dd5212a40576a"
+  },
+  "Proof/GolayTrace017.lean": {
+    "source": "forest",
+    "sha256": "c35b7320911a1194a4b8549b4c2b363eea58f55f84dd9ae2f232d7633acc3578"
+  },
+  "Proof/GolayTrace018.lean": {
+    "source": "forest",
+    "sha256": "be4390dbdb9160d2db98a8f7bd054c45dc6ca1a62e7283a3f0c8511f64dad455"
+  },
+  "Proof/GolayTrace019.lean": {
+    "source": "forest",
+    "sha256": "4888dac579ba471ec165142aff572cd8e8cc50c4276b224f8f39d928c9d6fed2"
+  },
+  "Proof/GolayTrace020.lean": {
+    "source": "forest",
+    "sha256": "44f6215b6179e923bcd972dae215c6d7ca4af38951ef5da3e9619fb8479b65e4"
+  },
+  "Proof/GolayTrace021.lean": {
+    "source": "forest",
+    "sha256": "477685be5f58cfbb5d4b25f900e21d6a0446f78ea0df9a97b2d2f04e582f01ad"
+  },
+  "Proof/GolayTrace022.lean": {
+    "source": "forest",
+    "sha256": "cebae3d55ee71a6e700af31269469fdd11258e7163c5f02c61c99c3effa74d9c"
+  },
+  "Proof/GolayTrace023.lean": {
+    "source": "forest",
+    "sha256": "c46211e23bf882426e3579da72fa09a662bff07e38a9b6146dbda1f451fb31ba"
+  },
+  "Proof/GolayTrace024.lean": {
+    "source": "forest",
+    "sha256": "f867cde76db1496f0ee4183496fcb53abd530f2bf84f53e81b550445fc985563"
+  },
+  "Proof/GolayTrace025.lean": {
+    "source": "forest",
+    "sha256": "be6fc21b8d27c16f02840e925016e89d3e89ac830ee15028640dd82ea1c8d94f"
+  },
+  "Proof/GolayTrace026.lean": {
+    "source": "forest",
+    "sha256": "c8fa5ed7f5c08fd1174bfdd4d4f6887f7bff004a612ee162f81adac72749cf24"
+  },
+  "Proof/GolayTrace027.lean": {
+    "source": "forest",
+    "sha256": "57125f6be839dd9be5f28c4de03ee358669a111346bd3753dd087724090e3794"
+  },
+  "Proof/GolayTrace028.lean": {
+    "source": "forest",
+    "sha256": "4773d30a2cd7a997c9f6eefb02ba43708227635bc4269d7fba21c5abd8291218"
+  },
+  "Proof/GolayTrace029.lean": {
+    "source": "forest",
+    "sha256": "99ea2544fa096d3323d76ec172fee4c882f711999b955d0021476615d1062136"
+  },
+  "Proof/GolayTrace030.lean": {
+    "source": "forest",
+    "sha256": "aa4ec15de9aa1c424190e83256c39931d507bf658c3d2cf18d8d8eb1de68ad1c"
+  },
+  "Proof/GolayTrace031.lean": {
+    "source": "forest",
+    "sha256": "841b876ba572f4cb7d5447c8149fab65c813aec637af6de9cfa223a44652b7e5"
+  },
+  "Proof/GolayTrace032.lean": {
+    "source": "forest",
+    "sha256": "6c3c1a2465161056cf922f89809178d02d16012e93304635871c15ebd4e8298f"
+  },
+  "Proof/GolayTrace033.lean": {
+    "source": "forest",
+    "sha256": "eb55754f23abe63fca78ccec159204928e14eb0d380fbcd7f6177027f7940cb1"
+  },
+  "Proof/GolayTrace034.lean": {
+    "source": "forest",
+    "sha256": "f67ba2fb1f0935fd8b1edb6f2f6bae04c1a76e8f2add195d8f7acdc9d6e48ef2"
+  },
+  "Proof/GolayTrace035.lean": {
+    "source": "forest",
+    "sha256": "1f8016ec35eccdf0bc22978a18858b214d133ee0392448105326d9670cb0d687"
+  },
+  "Proof/GolayTrace036.lean": {
+    "source": "forest",
+    "sha256": "a06f56020277118f0a6b47d75cfbbd47d152a9f548a39e63b6552a857201f782"
+  },
+  "Proof/GolayTrace037.lean": {
+    "source": "forest",
+    "sha256": "e54d155f32fc6fc91133cb2c52057486dd09a5eedfe5b80f52f1603c38d8f6b6"
+  },
+  "Proof/GolayTrace038.lean": {
+    "source": "forest",
+    "sha256": "722b3876d93698f2ab049d6a2ff623bb93f8f744ced2d4d9cc3710682fb2365c"
+  },
+  "Proof/GolayTrace039.lean": {
+    "source": "forest",
+    "sha256": "ce2602009c48ffa05993a85ed37c26903e2a2f90b3d0b64a5cc83b0465a9c158"
+  },
+  "Proof/GolayTrace040.lean": {
+    "source": "forest",
+    "sha256": "1a47f9d4ecdc40bb9204e6286df3d4e8e254cbf82b71b2cb82ac4c8f66df7eaf"
+  },
+  "Proof/GolayTrace041.lean": {
+    "source": "forest",
+    "sha256": "e875111cccbfa565b3a1b1683b52ea8d5be484ba2b3e4bf534a6b90bf8890881"
+  },
+  "Proof/GolayTrace042.lean": {
+    "source": "forest",
+    "sha256": "a5975f53d511f23730b0ee3ced4e4bcbb96839ea3ae48c81a9956defaf384ead"
+  },
+  "Proof/GolayTrace043.lean": {
+    "source": "forest",
+    "sha256": "f0d0fd2beb5502b2a2f129ccd91eba82fd8fd37be7319a2249351bdc7859b025"
+  },
+  "Proof/GolayTrace044.lean": {
+    "source": "forest",
+    "sha256": "a51bf339c041d6009d72f8340c10300f0c00b881dd9173f5bf7cf20c770da6cf"
+  },
+  "Proof/GolayTrace045.lean": {
+    "source": "forest",
+    "sha256": "e052a49c1e3d5097dc884a9b41f31dde31174e2acf0f36702f2c1051b518ce93"
+  },
+  "Proof/GolayTrace046.lean": {
+    "source": "forest",
+    "sha256": "0012a7a426cd325264b8b1e397c52b57be4da43b147625e33858b29936e9f2a6"
+  },
+  "Proof/GolayTrace047.lean": {
+    "source": "forest",
+    "sha256": "c13614ac94b1a8e6422c02c2d43baa8ae3cab136d60659df1b8e574eaceff1a8"
+  },
+  "Proof/GolayTrace048.lean": {
+    "source": "forest",
+    "sha256": "c9558dbe5f64e7db774ba002de2aa2c1f516a19afeeddafd64f4f8f7903a3a1d"
+  },
+  "Proof/GolayTrace049.lean": {
+    "source": "forest",
+    "sha256": "13d5b7face5bca6153c7f01f4072c0fbf8857ecca1d63484e4829282b0759fe2"
+  },
+  "Proof/GolayTrace050.lean": {
+    "source": "forest",
+    "sha256": "c8e092e5d467a2ec47593230e4f0e1bd6f4fc4739d2f0ddd66c9b95e00e191f8"
+  },
+  "Proof/GolayTrace051.lean": {
+    "source": "forest",
+    "sha256": "0dbf26397b74c4b47d555de82bbf369ae693bce87f1eae77ed6467fde083e0d1"
+  },
+  "Proof/GolayTrace052.lean": {
+    "source": "forest",
+    "sha256": "737ff6a69e43f684e8c1d37670be70c551a7004c7362b9648d6ae7a89f4aeadc"
+  },
+  "Proof/GolayTrace053.lean": {
+    "source": "forest",
+    "sha256": "e2a2579f45c218230c50c2fa824ab97d998648f7a8402b79e2030311801c5ee7"
+  },
+  "Proof/GolayTrace054.lean": {
+    "source": "forest",
+    "sha256": "fcc0b5eafbb80177da3b9e12713fb5fa8b976eb5ae4ae4bbcc62151fc86bc875"
+  },
+  "Proof/GolayTrace055.lean": {
+    "source": "forest",
+    "sha256": "041c8ab8aa580b640ffa0f9c314c781b3877864309d0a4e6573c47cb67384b2d"
+  },
+  "Proof/GolayTrace056.lean": {
+    "source": "forest",
+    "sha256": "84580c5757b6bbaa5e0e57d265bcb4ba5774ace89984b6cd41fe8ec15abdaea0"
+  },
+  "Proof/GolayTrace057.lean": {
+    "source": "forest",
+    "sha256": "c025c1c29ae6930458a4c38b93587e3419d958366582fe10d5ee7e9ff0d7e48f"
+  },
+  "Proof/GolayTrace058.lean": {
+    "source": "forest",
+    "sha256": "dea4e30c0ffe5adc9e47f7999530088a28bd65e64e7b8d4b55e1e8ebcf09782b"
+  },
+  "Proof/GolayTrace059.lean": {
+    "source": "forest",
+    "sha256": "a3997ab71f0654b88f2da9936dba1687a996d8a428609bb54de8bcee7db508e9"
+  },
+  "Proof/GolayTrace060.lean": {
+    "source": "forest",
+    "sha256": "c9c67f05a55cfd6108ffdd3a8354d28c64b7869bde185b2db5e2a1c196e1f50e"
+  },
+  "Proof/GolayTrace061.lean": {
+    "source": "forest",
+    "sha256": "843d5d50a6a6e9e1f329c6055ec5fd53e076ac846f4f35bd12b33c405130fbb8"
+  },
+  "Proof/GolayTrace062.lean": {
+    "source": "forest",
+    "sha256": "56c60715c2b880572f598a912c684ec0648a4e96355b244fdde841ebc26cc8a9"
+  },
+  "Proof/GolayTrace063.lean": {
+    "source": "forest",
+    "sha256": "efc7e2c1f39f9c43170913c24249d6ac808dbd2428f75602746d79c8391103b8"
+  },
+  "Proof/GolayTrace064.lean": {
+    "source": "forest",
+    "sha256": "d4fc0d4c854c2b46e8de7d9799f9f9aef5bbf967d03b2dbdfa1869391c099b5b"
+  },
+  "Proof/GolayTrace065.lean": {
+    "source": "forest",
+    "sha256": "631c662d4e1da1637075ee880aca2e08895356457819e721dbd78a1d005b2195"
+  },
+  "Proof/GolayTrace066.lean": {
+    "source": "forest",
+    "sha256": "cc7f356e7154a7b3a02664510b2a2c3bd6ee88af4620f69b8af68ba6ae776d18"
+  },
+  "Proof/GolayTrace067.lean": {
+    "source": "forest",
+    "sha256": "ea7e94c97749c6ae0416347a9aa11c30c22600fad099c9b51c77b366529d6cc9"
+  },
+  "Proof/GolayTrace068.lean": {
+    "source": "forest",
+    "sha256": "16e7e97e5d3bd2daf2f167c626ac4010486916ba8a278ef4020b7f5d77906a2d"
+  },
+  "Proof/GolayTrace069.lean": {
+    "source": "forest",
+    "sha256": "5846c5b242b4467457a88bf4292ddc5c7eca71da48283ec2b117b10a9252153c"
+  },
+  "Proof/GolayTrace070.lean": {
+    "source": "forest",
+    "sha256": "9404af9350c76115cd70d70f1c2a63772d2e09328d48ec49947e922f741f7bde"
+  },
+  "Proof/GolayTrace071.lean": {
+    "source": "forest",
+    "sha256": "0d5a1deb3f0c1519f3abbf82cb2c537c7e009a8ff8ebf90489a59e1dd4070dc1"
+  },
+  "Proof/GolayTrace072.lean": {
+    "source": "forest",
+    "sha256": "0ca753c3f3763938443c19d2053521ed13d932e4856d06f4d5a985fdf33e3f3e"
+  },
+  "Proof/GolayTrace073.lean": {
+    "source": "forest",
+    "sha256": "3ded71160e82242b9b3e1d5d49332864319a42eed92f06425295c0fc3fceef08"
+  },
+  "Proof/GolayTrace074.lean": {
+    "source": "forest",
+    "sha256": "a00584acdd23e016f053893550c8caee1ecf097952b4721a4a6bf7987f9f0193"
+  },
+  "Proof/GolayTrace075.lean": {
+    "source": "forest",
+    "sha256": "5db5688b863d45769b980557bb62244ad45b413828ce9b503666f1ab4e204588"
+  },
+  "Proof/GolayTrace076.lean": {
+    "source": "forest",
+    "sha256": "79560c6dddfacc2e59c763d22aed50e81064d053f3dba905f7644ac9821038ad"
+  },
+  "Proof/GolayTrace077.lean": {
+    "source": "forest",
+    "sha256": "bd29d0fd4fd9ed1a81cff27a3f0c70f21c9afd2521488d626c6eea1952cf50dd"
+  },
+  "Proof/GolayTrace078.lean": {
+    "source": "forest",
+    "sha256": "14d66bc3bb7c220942949ce93e8c6c45dbc43fb2f928e6b12c93be7fc174ca07"
+  },
+  "Proof/GolayTrace079.lean": {
+    "source": "forest",
+    "sha256": "51bc1f58ebac755f30e938ee35e3c192ecbf82c537d6365c7a1324066df7bfc7"
+  },
+  "Proof/GolayTrace080.lean": {
+    "source": "forest",
+    "sha256": "bbf3c99cc6662bd95b0061c8b0115fdb845bc89bc285217454675015026cc26d"
+  },
+  "Proof/GolayTrace081.lean": {
+    "source": "forest",
+    "sha256": "3f6ac1f2f597014625ab1220caa52289c9341c7d3b756db08b19c69a1262b31b"
+  },
+  "Proof/GolayTrace082.lean": {
+    "source": "forest",
+    "sha256": "81eeee8a62836294a831a3df6ac740fc4b1328667b9b786ef5f3274fd3b598fd"
+  },
+  "Proof/GolayTrace083.lean": {
+    "source": "forest",
+    "sha256": "a21afa2e3e9aebcdf130dcc2b84050b5bb870e412c7177c563b2fb8bb0150584"
+  },
+  "Proof/GolayTrace084.lean": {
+    "source": "forest",
+    "sha256": "79f4e889ca4ee3c24ca84894bdd50d2e4b90c221ba6931d8915734eaf8878fa4"
+  },
+  "Proof/GolayTraceIndex.lean": {
+    "source": "forest",
+    "sha256": "6c0b380ad09bf22016bd870e78f0298ce27d5a86a366f829c02d59404831485e"
+  },
+  "Proof/GolayTreeCollapse.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "37652d0a671997d90a79be89161a4c36bb60bd44f545eedf74c6ab245fea6f19",
+    "file": "proof/forests/GolayTreeCollapse.lean"
+  },
+  "Proof/GolayTreeModel.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "6a4aa602c10683cb075536929847a99332705332658676535b6a118061cfae1d",
+    "file": "proof/forests/GolayTreeModel.lean"
+  },
+  "Proof/GolayTreePeeling.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "ac6ab545b014b3f2746f6eb8def628209df1ba435884e4d28e2fc0d892e5e002",
+    "file": "proof/forests/GolayTreePeeling.lean"
+  },
+  "Proof/GolayTreePieces.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "256933c0df36afbfc8a807feddbe81b93866d4c7336d97ff7501d3c3719be31c",
+    "file": "proof/forests/GolayTreePieces.lean"
+  },
+  "Proof/GolayUnitExpansion.lean": {
+    "source": "Ali Can Bozkurt",
+    "sha256": "5510a0dd7ee026bec30f2dd0468e5f47ed00342282dd480a7323f572f5446021",
+    "file": "proof/forests/GolayUnitExpansion.lean"
+  },
+  "Proof/Lemmas/Affine.lean": {
+    "source": "Ye",
+    "sha256": "e3a8e6540050c59c8e0d83dfbee63ab1b43cd542fc4abf80510e61702eefe049",
+    "upstream_sha256": "e3a8e6540050c59c8e0d83dfbee63ab1b43cd542fc4abf80510e61702eefe049",
+    "file": "proof/model/Lemmas/Affine.lean"
+  },
+  "Proof/Lemmas/Barrier.lean": {
+    "source": "Ye",
+    "sha256": "4293b34ecc1dd12247a12760b59b5486102392ddd3b31399c714acaa8ac6d548",
+    "upstream_sha256": "4293b34ecc1dd12247a12760b59b5486102392ddd3b31399c714acaa8ac6d548",
+    "file": "proof/model/Lemmas/Barrier.lean"
+  },
+  "Proof/Lemmas/Block.lean": {
+    "source": "Ye",
+    "sha256": "a3db6680818d24afd08fab201accea23b325eaa7240278dc483730184e1e1091",
+    "upstream_sha256": "a3db6680818d24afd08fab201accea23b325eaa7240278dc483730184e1e1091",
+    "file": "proof/model/Lemmas/Block.lean"
+  },
+  "Proof/Lemmas/Code.lean": {
+    "source": "Ye",
+    "sha256": "f5b4cfc3a0ce6026306b20a509f657c36e61cd8d777d46174b0afd0e4a805a5f",
+    "upstream_sha256": "f5b4cfc3a0ce6026306b20a509f657c36e61cd8d777d46174b0afd0e4a805a5f",
+    "file": "proof/model/Lemmas/Code.lean"
+  },
+  "Proof/Lemmas/Counts.lean": {
+    "source": "Ye",
+    "sha256": "8c7779e290f9a95e1de7c6da8633cff36433718ef8790c5f5ff8f4e436468100",
+    "upstream_sha256": "8c7779e290f9a95e1de7c6da8633cff36433718ef8790c5f5ff8f4e436468100",
+    "file": "proof/model/Lemmas/Counts.lean"
+  },
+  "Proof/Lemmas/Eigen.lean": {
+    "source": "Ye",
+    "sha256": "6c67e24bc020f4c0e3c8ebbaef391d5e38d9de7b692617e6245a8ae95f4ec6f9",
+    "upstream_sha256": "6c67e24bc020f4c0e3c8ebbaef391d5e38d9de7b692617e6245a8ae95f4ec6f9",
+    "file": "proof/model/Lemmas/Eigen.lean"
+  },
+  "Proof/Lemmas/Exact.lean": {
+    "source": "Ye",
+    "sha256": "a30e48f32ba90011c4a3da4ea341e1e23cdc9a79bcf53805172c538d05b6b7b6",
+    "upstream_sha256": "a30e48f32ba90011c4a3da4ea341e1e23cdc9a79bcf53805172c538d05b6b7b6",
+    "file": "proof/model/Lemmas/Exact.lean"
+  },
+  "Proof/Lemmas/Flow.lean": {
+    "source": "Ye",
+    "sha256": "95849e470ad3cd9bafe61747bad17e593683ef10820cce6517ef57e98ff08cc4",
+    "upstream_sha256": "95849e470ad3cd9bafe61747bad17e593683ef10820cce6517ef57e98ff08cc4",
+    "file": "proof/model/Lemmas/Flow.lean"
+  },
+  "Proof/Lemmas/Linear.lean": {
+    "source": "Ye",
+    "sha256": "457711da839c877105250a79a68dbc0b04563328d2a7977806b4ec5bae51d36b",
+    "upstream_sha256": "457711da839c877105250a79a68dbc0b04563328d2a7977806b4ec5bae51d36b",
+    "file": "proof/model/Lemmas/Linear.lean"
+  },
+  "Proof/Lemmas/Lower.lean": {
+    "source": "Ye",
+    "sha256": "dce893b2967ca2809ca1b64467282cec69ef5f9699d28a246ff24dc612d5a44f",
+    "upstream_sha256": "dce893b2967ca2809ca1b64467282cec69ef5f9699d28a246ff24dc612d5a44f",
+    "file": "proof/model/Lemmas/Lower.lean"
+  },
+  "Proof/Lemmas/Pauli.lean": {
+    "source": "Ye",
+    "sha256": "2a70911d9db0884031519d8c425fcc9d67ddf23125218b65a2a5ac7131251095",
+    "upstream_sha256": "2a70911d9db0884031519d8c425fcc9d67ddf23125218b65a2a5ac7131251095",
+    "file": "proof/model/Lemmas/Pauli.lean"
+  },
+  "Proof/Lemmas/Signs.lean": {
+    "source": "Ye",
+    "sha256": "9d1096e4f21a79f3b646bb6bf84b83bacef4963b17c385c55bc26a857f34f09b",
+    "upstream_sha256": "9d1096e4f21a79f3b646bb6bf84b83bacef4963b17c385c55bc26a857f34f09b",
+    "file": "proof/model/Lemmas/Signs.lean"
+  },
+  "lower37/Apply.lean": {
+    "source": "Kuprel",
+    "sha256": "676fd49112bd5371747c96061c96ef0d2df76a0799fd78de396a1deed806a01d",
+    "upstream_sha256": "676fd49112bd5371747c96061c96ef0d2df76a0799fd78de396a1deed806a01d"
+  },
+  "lower37/Blocks.lean": {
+    "source": "Kuprel",
+    "sha256": "ea723982647a40851da366b7c921186f3d65c47115dbc8eafef7c531ebdd5c84",
+    "upstream_sha256": "4c0261d552961887783ce37eacf91b85569568161fc67245422b445e087f33e6"
+  },
+  "lower37/Board.lean": {
+    "source": "Kuprel",
+    "sha256": "2271157f9d863234125ff42d9a3d475bd6d3752c5ac8428469c8aa95fd4b9358",
+    "upstream_sha256": "8fdb6ecc6098b427764f94a46a3807f4dcf1a0a93ea3eafa6c2814ae9cfa9aaf"
+  },
+  "lower37/Certificate.lean": {
+    "source": "Kuprel",
+    "sha256": "6a99f760531d35beb1e7c4ff3ca0052398284cf0170554d5815d85296fa9f818",
+    "upstream_sha256": "6a99f760531d35beb1e7c4ff3ca0052398284cf0170554d5815d85296fa9f818"
+  },
+  "lower37/ChargeTable.lean": {
+    "source": "Kuprel",
+    "sha256": "9b14c81f48e23c42791ea1a891ca6ddc868ce14ee720993fdbedd3a567e6065a",
+    "upstream_sha256": "9b14c81f48e23c42791ea1a891ca6ddc868ce14ee720993fdbedd3a567e6065a"
+  },
+  "lower37/Check.lean": {
+    "source": "Kuprel",
+    "sha256": "ad58a6660129005d984ee421149e1260e2bf36018b8bec27f51bd670e6b67a43",
+    "upstream_sha256": "ad58a6660129005d984ee421149e1260e2bf36018b8bec27f51bd670e6b67a43"
+  },
+  "lower37/Coordinates.lean": {
+    "source": "Kuprel",
+    "sha256": "fb69bf86d660659f69c11bda02fff86ff23381f81428ad25e419caa20b21224a",
+    "upstream_sha256": "de49bf1d88f9e21688a6b7736fd28d432482b081661f17f5bb060f412fd1b734"
+  },
+  "lower37/Cuts.lean": {
+    "source": "Kuprel",
+    "sha256": "95856fafe9a67bc9942ba88348d018305c94b3092813ac437c89bda315772159",
+    "upstream_sha256": "95856fafe9a67bc9942ba88348d018305c94b3092813ac437c89bda315772159"
+  },
+  "lower37/Density.lean": {
+    "source": "Kuprel",
+    "sha256": "a955d0bf86c50ca8b55fee68afebd1a185c0591d54985c477278c4096b9123af",
+    "upstream_sha256": "a955d0bf86c50ca8b55fee68afebd1a185c0591d54985c477278c4096b9123af"
+  },
+  "lower37/Expand.lean": {
+    "source": "Kuprel",
+    "sha256": "68b12198f2bff3a266e64fefa75988c907fc4addcd84c8a22cc24f541344f244",
+    "upstream_sha256": "68b12198f2bff3a266e64fefa75988c907fc4addcd84c8a22cc24f541344f244"
+  },
+  "lower37/Layers.lean": {
+    "source": "Kuprel",
+    "sha256": "d9c6a9e25019b8af393d4fcf9e4af7d807a4f5b5488821a99d461de0768168d8",
+    "upstream_sha256": "a0bd9501817f0eb0adb901c662af893b935204d52ad92933ff5fb32d43cf220c"
+  },
+  "lower37/Link.lean": {
+    "source": "Kuprel",
+    "sha256": "1b265000f2fd4bcc803baa174b496b81e82067cf464dccb25a4f29a0442292c0",
+    "upstream_sha256": "1b265000f2fd4bcc803baa174b496b81e82067cf464dccb25a4f29a0442292c0"
+  },
+  "lower37/Localized.lean": {
+    "source": "Kuprel",
+    "sha256": "a2f2a324757dedf6a2edc942798e7814243ece86ae6e5b56eaddb081e1667fb8",
+    "upstream_sha256": "a2f2a324757dedf6a2edc942798e7814243ece86ae6e5b56eaddb081e1667fb8"
+  },
+  "lower37/Lower.lean": {
+    "source": "Kuprel",
+    "sha256": "c63418eec2c4e86a98db596aef61494abfe70d8c55c3c78b03f1ff412f796126",
+    "upstream_sha256": "c63418eec2c4e86a98db596aef61494abfe70d8c55c3c78b03f1ff412f796126"
+  },
+  "lower37/Model.lean": {
+    "source": "Kuprel",
+    "sha256": "7f1c2ce2b5c495a28807ac591430e6d573ebc4d27f1af6758ebcc15477ad9c1c",
+    "upstream_sha256": "7f1c2ce2b5c495a28807ac591430e6d573ebc4d27f1af6758ebcc15477ad9c1c"
+  },
+  "lower37/Offers.lean": {
+    "source": "Kuprel",
+    "sha256": "79ac2fe323794d94167f8e2f376c99ced1de3fed1e02c2e7f355266d89a101e3",
+    "upstream_sha256": "99cc1b4d99b92fb07f32797faeff1fa8461e00f93a245448c7c80dc8632d0aab"
+  },
+  "lower37/Omit.lean": {
+    "source": "Kuprel",
+    "sha256": "d5a13fc1186d427b83b34a9947e4e14283febf1f62df1db9dd9c4577c749d9a9",
+    "upstream_sha256": "d5a13fc1186d427b83b34a9947e4e14283febf1f62df1db9dd9c4577c749d9a9"
+  },
+  "lower37/Order.lean": {
+    "source": "Kuprel",
+    "sha256": "b21bb422401ed693bb23b064c4c0cf078b9dbee9ea31e07e5157d3eb05d14cfc",
+    "upstream_sha256": "b21bb422401ed693bb23b064c4c0cf078b9dbee9ea31e07e5157d3eb05d14cfc"
+  },
+  "lower37/Prices.lean": {
+    "source": "Kuprel",
+    "sha256": "f0bc1ee513c8b3287a579abc30aeff77fe4a330c6558d871d8e8134bc401e638",
+    "upstream_sha256": "f0bc1ee513c8b3287a579abc30aeff77fe4a330c6558d871d8e8134bc401e638"
+  },
+  "lower37/Route.lean": {
+    "source": "Kuprel",
+    "sha256": "d2a9b404e70a00d6a49a4efb672fe625181d14005841121f3d563d42a7940e28",
+    "upstream_sha256": "d2a9b404e70a00d6a49a4efb672fe625181d14005841121f3d563d42a7940e28"
+  },
+  "lower37/Small.lean": {
+    "source": "Kuprel",
+    "sha256": "2ac6e09771f6d1880c00f26c7a66114036739b466cce74f67ff99a777c43f3d5",
+    "upstream_sha256": "2ac6e09771f6d1880c00f26c7a66114036739b466cce74f67ff99a777c43f3d5"
+  },
+  "lower37/Unit.lean": {
+    "source": "Kuprel",
+    "sha256": "bb5a91254f50a6e39c9caf8d654c88736bed492d3280385395f9140f65cf7ca8",
+    "upstream_sha256": "bb5a91254f50a6e39c9caf8d654c88736bed492d3280385395f9140f65cf7ca8"
+  }
+}

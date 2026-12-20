@@ -1,0 +1,520 @@
+A50.Five.witness :
+  A50.Five.circuit.layers.length = 5 ∧
+    A50.countCX A50.Five.circuit = 44 ∧
+      (∀ (l : Layer), l ∈ A50.Five.circuit.layers → l.valid) ∧ exactRay (output A50.Five.circuit)
+'A50.Five.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.Six.witness :
+  A50.Six.circuit.layers.length = 6 ∧
+    A50.countCX A50.Six.circuit = 43 ∧
+      (∀ (l : Layer), l ∈ A50.Six.circuit.layers → l.valid) ∧ exactRay (output A50.Six.circuit)
+'A50.Six.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.below_five {d b : Nat} (hd : d < 5) : ¬A50.Achievable d b
+'A50.below_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.count_lower (c : Circuit) (v : ∀ (l : Layer), l ∈ c.layers → l.valid) (e : exactRay (output c)) : 37 ≤ A50.countCX c
+'A50.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.finite_search (d b : Nat) : A50.Achievable d b ↔ A50.Search d b
+'A50.finite_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.forty_two : (∃ d, A50.Achievable d 42) ↔ A50.Search 42 42
+'A50.forty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.stabilizes {d b : Nat} (hd : 42 ≤ d) : A50.Achievable d b ↔ A50.Achievable 42 b
+'A50.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.records_iff :
+  (∀ (d b : Nat), A50.Achievable d b ↔ d = 5 ∧ 44 ≤ b ∨ 6 ≤ d ∧ 43 ≤ b) ↔ ¬A50.Search 42 42 ∧ ¬A50.Search 5 43
+'A50.records_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.represent (s : List Local) (l : List Layer) (v : ∀ (a : Layer), a ∈ l → a.valid) :
+  ∃ F,
+    Bound.Strong (List.foldl applyLayer (List.foldl applyLocal Golay.initial s) l) F ∧
+      Bound.Realized F (List.map (fun a => a.gates.length) l).sum
+'Bound.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.prepare_frame {F : Bound.Family} {n : Nat} {ψ : Wave} (h : Bound.Realized F n) (s : Bound.Strong ψ F)
+  (e : exactRay ψ) :
+  ∃ g q,
+    Bound.View g q F n ∧
+      Bound.Frame g (List.map q wires) ∧ Bound.Rigid g (List.map q wires) ∧ List.length g + 23 = 3 * n
+'Bound.prepare_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.Short.start {g : Bound.Net} {F : Bound.Family} (q : Wire → Bound.V) (plain : ∀ (e : Bound.Edge), e ∈ g → e.w = 0)
+  (encode : ∀ (f : Bound.Paint), Bound.Enc F (fun i => f (q i)) (Bound.cut g f)) :
+  Bound.Short.Routes F g (List.map q wires)
+'Bound.Short.start' depends on axioms: [propext]
+Bound.Short.reduce {g : Bound.Net} {L : List Bound.V} {F : Bound.Family} (c : Bound.Frame g L) (k : Bound.Rigid g L)
+  (r : Bound.Short.Routes F g L) :
+  ∃ t,
+    Bound.Core t ∧
+      Bound.Rigid t [] ∧
+        Bound.Short.Routes F t [] ∧
+          Bound.mass t = Bound.mass g + L.length ∧ List.length t + 2 * L.length = List.length g
+'Bound.Short.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.Check.impossible (x : Bound.Check.Values) (h : Bound.Check.Model x) : False
+'Bound.Check.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.HeptadTables.canonical_star_counts :
+  ((HeptadTables.sumStats HeptadTables.chunkRange0).fst + (HeptadTables.sumStats HeptadTables.chunkRange1).fst +
+                  (HeptadTables.sumStats HeptadTables.chunkRange2).fst +
+                (HeptadTables.sumStats HeptadTables.chunkRange3).fst +
+              (HeptadTables.sumStats HeptadTables.chunkRange4).fst +
+            (HeptadTables.sumStats HeptadTables.chunkRange5).fst +
+          (HeptadTables.sumStats HeptadTables.chunkRange6).fst +
+        (HeptadTables.sumStats HeptadTables.chunkRange7).fst,
+      (HeptadTables.sumStats HeptadTables.chunkRange0).snd + (HeptadTables.sumStats HeptadTables.chunkRange1).snd +
+                  (HeptadTables.sumStats HeptadTables.chunkRange2).snd +
+                (HeptadTables.sumStats HeptadTables.chunkRange3).snd +
+              (HeptadTables.sumStats HeptadTables.chunkRange4).snd +
+            (HeptadTables.sumStats HeptadTables.chunkRange5).snd +
+          (HeptadTables.sumStats HeptadTables.chunkRange6).snd +
+        (HeptadTables.sumStats HeptadTables.chunkRange7).snd) =
+    (27783, 7686)
+'Golay.HeptadTables.canonical_star_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.HeptadTables.star_discharge_ineq (i j0 j1 j2 : Fin 73) (cv : Int)
+  (hval : HeptadTables.starCVal i j0 j1 j2 = some cv) :
+  54 * ↑(HeptadTables.localTypeOf i).s ≤
+    102 + HeptadTables.alpha (↑i) (↑j0) (HeptadTables.localTypeOf i).m0 +
+          HeptadTables.alpha (↑i) (↑j1) (HeptadTables.localTypeOf i).m1 +
+        HeptadTables.alpha (↑i) (↑j2) (HeptadTables.localTypeOf i).m2 +
+      2 * cv
+'Golay.HeptadTables.star_discharge_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.LabeledCore.heptad_terminal_core_cnot_ge_36 {G B : Nat} (hB : B + 46 = 2 * G) (H : LabeledCore B) :
+  26 ≤ B ∧ 36 ≤ G
+'Golay.LabeledCore.heptad_terminal_core_cnot_ge_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.circuit_to_minimum_core (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c)) :
+  ∃ B L, Tensor.Reduced L ∧ Tensor.Obtained (Tensor.finalRows c) L ∧ 26 ≤ B ∧ B % 2 = 0 ∧ B + 46 ≤ 2 * totalCNOTs c
+'Golay.circuit_to_minimum_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.circuit_minimum_stabilizer_network (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid)
+  (v : exactRay (output c)) :
+  ∃ B L V D,
+    Tensor.SignedMinimum V D ∧
+      V.length = B + 23 ∧
+        Tensor.Reduced L ∧
+          26 ≤ B ∧
+            B % 2 = 0 ∧
+              B + 46 ≤ 2 * totalCNOTs c ∧
+                ∃ n W E hl done I, Cut.Projects V (Tensor.bare D) W E ∧ W.length = B ∧ I.labeled hl done ≍ L
+'Golay.circuit_minimum_stabilizer_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.NetworkCapacity.realized {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {V : List Nat} {D : Tensor.Diagram} (m : Tensor.Minimum (Tensor.finalRows c) V D) {n : Nat}
+  (h : V.length + 23 = 2 * n) : Bound.Realized (NetworkCapacity.rows c) n
+'Golay.NetworkCapacity.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.NetworkCapacity.strong (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) :
+  Bound.Strong (output c) (NetworkCapacity.rows c)
+'Golay.NetworkCapacity.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.circuit_ge38 (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c)) :
+  38 ≤ totalCNOTs c
+'Golay.circuit_ge38' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.circuit_minimum_ge38 (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c)) :
+  38 ≤ totalCNOTs c
+'Golay.circuit_minimum_ge38' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.remaining_orders_after28 (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  (hg : totalCNOTs c ≤ 42) : ∃ B L, Tensor.Reduced L ∧ Tensor.Obtained (Tensor.finalRows c) L ∧ B ∈ [30, 32, 34, 36, 38]
+'Golay.remaining_orders_after28' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.order30_of_budget38 (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  (hg : totalCNOTs c ≤ 38) : ∃ L, Tensor.Reduced L ∧ Tensor.Obtained (Tensor.finalRows c) L
+'Golay.order30_of_budget38' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.circuit_network (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c)) :
+  ∃ V D, Tensor.Realizes (Tensor.finalRows c) V D ∧ V.length + 23 = 2 * totalCNOTs c
+'Golay.Tensor.circuit_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.four_leg {ι : Type} (x y z w : Tensor.Leg ι)
+  (h : ∀ (p q : ι), (Tensor.form x p q ^^ Tensor.form y p q) = (Tensor.form z p q ^^ Tensor.form w p q)) :
+  Tensor.Single x y ∨ Tensor.Single x z ∨ Tensor.Single x w
+'Golay.Tensor.four_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.isotropic_size {ι α : Type} (cols : List (Tensor.Leg ι)) (rows : List α) (r : α → ι) (nd : rows.Nodup)
+  (sep : ∀ (p : α), p ∈ rows → ∀ (q : α), q ∈ rows → (∀ (a : Tensor.Leg ι), a ∈ cols → a (r p) = a (r q)) → p = q)
+  (iso :
+    ∀ (p : α),
+      p ∈ rows →
+        ∀ (q : α),
+          q ∈ rows →
+            ∀ (t : α),
+              t ∈ rows → Tensor.paritySum (fun a => Tensor.triangle (a (r p)) (a (r q)) (a (r t))) cols = false) :
+  rows.length ≤ 2 ^ cols.length
+'Golay.Tensor.isotropic_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.rank_bound {ι : Type} (L : List Pa) (read : ι → Pa) (cover : ∀ (p : Pa), p ∈ L → ∃ i, read i = p)
+  (A : Bits) (bonds : List (Tensor.Leg ι))
+  (eq : ∀ (p q : ι), Tensor.pairing (Tensor.outer read A) p q = Tensor.pairing bonds p q) : Cut.Limited L A bonds.length
+'Golay.Tensor.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.minimize {r : Tensor.Readout} {V : List Nat} {D : Tensor.Diagram} (h : Tensor.Realizes r V D) :
+  ∃ W E, Tensor.Minimum r W E
+'Golay.Tensor.minimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.Minimum.handshake {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {V : List Nat} {D : Tensor.Diagram} (H : Tensor.Minimum (Tensor.finalRows c) V D) :
+  2 * List.length D = 3 * V.length + 23
+'Golay.Tensor.Minimum.handshake' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.Minimum.reduced {r : Tensor.Readout} {V : List Nat} {D : Tensor.Diagram} {n : Nat} {W : List Nat}
+  {E : Cut.Net} (H : Tensor.Minimum r V D) (h : Cut.Live n W E) (done : ∀ (i : Wire), Cut.deg E (Cut.Site.leaf i) = 0)
+  (proj : Cut.Projects V (Tensor.bare D) W E) (I : Cut.Indexing W E) : Tensor.Reduced (I.labeled h done)
+'Golay.Tensor.Minimum.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.minimum_core {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {V : List Nat} {D : Tensor.Diagram} (H : Tensor.Minimum (Tensor.finalRows c) V D) :
+  ∃ B L, Tensor.Reduced L ∧ Tensor.Obtained (Tensor.finalRows c) L ∧ V.length = B + 23 ∧ B % 2 = 0 ∧ 26 ≤ B
+'Golay.Tensor.minimum_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.Minimum.order26_impossible {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid)
+  (v : exactRay (output c)) {V : List Nat} {D : Tensor.Diagram} (m : Tensor.Minimum (Tensor.finalRows c) V D) :
+  V.length ≠ 26 + 23
+'Golay.Tensor.Minimum.order26_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.minimum_size {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {V : List Nat} {D : Tensor.Diagram} (m : Tensor.Minimum (Tensor.finalRows c) V D) : 51 ≤ V.length
+'Golay.Tensor.minimum_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.label_network {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {D : Tensor.Diagram} (ex : Tensor.ExactNetwork D) :
+  ∃ E, Tensor.Across E (Tensor.finalRows c) ∧ Tensor.trace E = Tensor.trace D
+'Golay.Tensor.label_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.Minimum.signed {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {V : List Nat} {D : Tensor.Diagram} (H : Tensor.Minimum (Tensor.finalRows c) V D) : Tensor.SignedMinimum V D
+'Golay.Tensor.Minimum.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.order28_excluded {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {L : LabeledCore 28} : ¬Tensor.Obtained (Tensor.finalRows c) L
+'Golay.Tensor.order28_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.Minimum.order28_impossible {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid)
+  (v : exactRay (output c)) {V : List Nat} {D : Tensor.Diagram} (m : Tensor.Minimum (Tensor.finalRows c) V D) :
+  V.length ≠ 28 + 23
+'Golay.Tensor.Minimum.order28_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.minimum_size53 {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {V : List Nat} {D : Tensor.Diagram} (m : Tensor.Minimum (Tensor.finalRows c) V D) : 53 ≤ V.length
+'Golay.Tensor.minimum_size53' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.obtained_ge30 {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {B : Nat} {L : LabeledCore B} (o : Tensor.Obtained (Tensor.finalRows c) L) : 30 ≤ B
+'Golay.Tensor.obtained_ge30' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.signed_network_size53 {V : List Nat} {D : Tensor.Diagram} (nd : V.Nodup)
+  (fit : ∀ (a : Cut.Site → Nat), Tensor.load D a ≤ Cut.slots V wires a) (sig : Tensor.ExactNetwork D) : 53 ≤ V.length
+'Golay.Tensor.signed_network_size53' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.SignedMinimum.at_least_53 {V : List Nat} {D : Tensor.Diagram} (s : Tensor.SignedMinimum V D) :
+  53 ≤ V.length
+'Golay.Tensor.SignedMinimum.at_least_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Components.physical37 {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  (hg : totalCNOTs c ≤ 37) : ∃ F, Bound.Strong (output c) F ∧ Phase2M.Components.At28 F
+'Phase2M.Components.physical37' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Components.general_price {g : Bound.Net} {l : List Bound.V} (G : Bound.Short.Graph g l)
+  (wt : Bound.mass g = 23) :
+  736 + 6 * (3 * Bound.Short.doubles g + Bound.sum l (Bound.Short.smallWeight g)) ≤ 30 * l.length
+'Phase2M.Components.general_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Components.Routed.expand_all {F : Bound.Family} {g : Bound.Net} {l : List Bound.V}
+  (h : Phase2M.Components.Routed F g l) :
+  ∃ t v,
+    Phase2M.Components.Routed F t v ∧
+      (∀ (e : Bound.Edge), e ∈ t → e.w ≤ 1) ∧
+        v.length = l.length + Bound.Short.doubles g ∧
+          List.length t = List.length g + Bound.Short.doubles g ∧
+            Bound.sum v (Bound.Short.smallWeight t) =
+              Bound.sum l (Bound.Short.smallWeight g) + 3 * Bound.Short.doubles g
+'Phase2M.Components.Routed.expand_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Colors.route_interval {F : Bound.Family} {g : Bound.Net} (rt : Bound.Short.Routes F g [])
+  (unit : ∀ (e : Bound.Edge), e ∈ g → e.w ≤ 1) (f : Bound.Paint) :
+  ∃ s l,
+    bw s = Bound.inside g f ∧
+      bw l = Bound.touch g f ∧
+        Bound.Short.On s l ∧ ∀ (t : Bits), Bound.Short.On s t → Bound.Short.On t l → Bound.Enc F t (Bound.cut g f)
+'Phase2M.Colors.route_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Ports.joint_floor {ψ : Wave} {F : Bound.Family} {s l : Bits} (h : Bound.Strong ψ F) (r : exactRay ψ) {b : Nat}
+  (sl : Bound.Short.On s l) (small : bw s ≤ 11) (short : bw l ≤ 10 → b + 2 ≤ bw l → 8 ≤ bw s)
+  (all : ∀ (t : Bits), Bound.Short.On s t → Bound.Short.On t l → Bound.Enc F t b) :
+  Phase2M.Omission.rankFloor (bw l) + Phase2M.Omission.rankFloor (23 - bw s) ≤ 11 + b
+'Phase2M.Ports.joint_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Omission.rank_floor (s : Bits) (r : Nat) (a b : List Bits) (c : Phase2M.Omission.Shortening s (emptyW :: a))
+  (d : Phase2M.Omission.Shortening (fun i => !s i) (emptyW :: b))
+  (wc : ∀ (x : Bits), x ∈ a → x ≠ emptyW ∧ ∃ z, ConstCheck x z) (wd : ∀ (x : Bits), x ∈ b → x ≠ emptyW ∧ dual x)
+  (rc : a.length + 1 = 2 ^ (bw s - r)) (rd : b.length + 1 = 2 ^ (11 - r)) : Phase2M.Omission.rankFloor (bw s) ≤ r
+'Phase2M.Omission.rank_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.closed_37 : ¬A50.Search 37 37
+'Phase2M.closed_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.both_routes38 (c : Circuit) (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  (hg : totalCNOTs c ≤ 38) :
+  totalCNOTs c = 38 ∧ searchAt 8 27 = true ∧ ∃ L, Tensor.Reduced L ∧ Tensor.Obtained (Tensor.finalRows c) L
+'Phase2M.both_routes38' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.record_range {d b : Nat} (up : b ≤ 46) (h : A50.Search d b) : ∃ n, 38 ≤ n ∧ n ≤ b ∧ possible n = true
+'Phase2M.record_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.route_to_rank {g : Bound.Net} {F : Bound.Family} {ψ : Wave} (h : Bound.Strong ψ F) (r : exactRay ψ)
+  (rt : Bound.Short.Routes F g []) (w : ∀ (e : Bound.Edge), e ∈ g → e.w ≤ 1) (f : Bound.Paint)
+  (small : Bound.inside g f ≤ 11) : admissible (Bound.inside g f) (Bound.touch g f) (Bound.cut g f)
+'Phase2M.Coverage.route_to_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.all_paints {goal credit : Nat} {g : Bound.Net} {l : Bound.Short.Block} (d : Board goal credit g l)
+  (f : Bound.Paint) : admissible (Bound.inside g f) (Bound.touch g f) (Bound.cut g f)
+'Phase2M.Coverage.all_paints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.terminal {goal credit : Nat} {g a : Bound.Net} {l : Bound.Short.Block} {t : Slots}
+  (h : Phase2M.Coverage.Pool goal credit g a l t) :
+  ∃ b m u, Phase2M.Coverage.Pool goal credit g b m u ∧ ∀ (i : Bound.V), i ∈ m → Bound.deg b i ≠ 1
+'Phase2M.Coverage.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.extract {goal credit : Nat} {g : Bound.Net} {l : Bound.Short.Block} (G : Board goal credit g l) :
+  ∃ rs rest, Forest goal credit g rs rest
+'Phase2M.Coverage.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.center {g : Bound.Net} {s : List Limb} (r : Root g s) :
+  ∃ u, Root g u ∧ Centered u ∧ bag u = bag s ∧ leaves u = leaves s
+'Phase2M.Coverage.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.label_all {goal credit : Nat} {g : Bound.Net} {l : Bound.Short.Block} {rs : List (List Limb)}
+  {rest : Bound.V → Nat} (d : Board goal credit g l) (h : Forest goal credit g rs rest) :
+  ∃ t m,
+    (parade t ++ m).Perm tags ∧
+      List.map (List.map (Limb.rename (source (Bound.Short.ones g)))) t = rs ∧
+        ∀ (j : Bound.V), List.count j (List.map (source (Bound.Short.ones g)) m) = rest j
+'Phase2M.Coverage.label_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.cube_of_forest {goal credit : Nat} {g : Bound.Net} {l : Bound.Short.Block} {m : List Nat}
+  {rs : List (List Limb)} {rest : Bound.V → Nat} (d : Board goal credit g l) (p : (parade rs ++ m).Perm tags)
+  (h : Forest goal credit g (List.map (List.map (Limb.rename (source (Bound.Short.ones g)))) rs) rest)
+  (c : ∀ (j : Bound.V), List.count j (List.map (source (Bound.Short.ones g)) m) = rest j) :
+  cube (flips (blocks rs m)) (moves rs) = true
+'Phase2M.Coverage.cube_of_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.diagram_model {goal credit : Nat} {g : Bound.Net} {l : Bound.Short.Block} (d : Board goal credit g l) :
+  ∃ rs m, acceptAt goal credit rs m = true
+'Phase2M.Coverage.diagram_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.physical_model (c : Circuit) (hc : ∀ (u : Layer), u ∈ c.layers → u.valid) (v : exactRay (output c))
+  (b : totalCNOTs c ≤ 37) : ∃ rs m, accept rs m = true
+'Phase2M.Coverage.physical_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.minimum_model {c : Circuit} (hc : ∀ (u : Layer), u ∈ c.layers → u.valid) (v : exactRay (output c))
+  {L : LabeledCore 28} (o : Tensor.Obtained (Tensor.finalRows c) L) : ∃ rs m, accept rs m = true
+'Phase2M.Coverage.minimum_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.complete {goal credit : Nat} {rs : Grove} {m : Bound.Short.Block}
+  (p : acceptAt goal credit rs m = true) : searchAt goal credit = true
+'Phase2M.Coverage.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.search_iff {goal credit : Nat} : searchAt goal credit = true ↔ ∃ rs m, acceptAt goal credit rs m = true
+'Phase2M.Coverage.search_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.general_board {n : Nat} (u : n ≤ 46) {ψ : Wave} {F : Bound.Family} (s : Bound.Strong ψ F)
+  (e : exactRay ψ) (v : Bound.Realized F n) : ∃ g l, Board (46 - n) (10 * n - 353) g l
+'Phase2M.Coverage.general_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.general_branch {n : Nat} (u : n ≤ 46) {ψ : Wave} {F : Bound.Family} (s : Bound.Strong ψ F)
+  (e : exactRay ψ) (v : Bound.Realized F n) : possible n = true
+'Phase2M.Coverage.general_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.direct_case37 (c : Circuit) (hc : ∀ (u : Layer), u ∈ c.layers → u.valid) (v : exactRay (output c))
+  (b : totalCNOTs c ≤ 37) : search = true
+'Phase2M.Coverage.direct_case37' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.order28_case {c : Circuit} (hc : ∀ (u : Layer), u ∈ c.layers → u.valid) (v : exactRay (output c))
+  {L : LabeledCore 28} (o : Tensor.Obtained (Tensor.finalRows c) L) : search = true
+'Phase2M.Coverage.order28_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.ge38_of_check (cert : search = false) (c : Circuit) (hc : ∀ (u : Layer), u ∈ c.layers → u.valid)
+  (v : exactRay (output c)) : 38 ≤ totalCNOTs c
+'Phase2M.Coverage.ge38_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.order28_of_check (cert : search = false) {c : Circuit} (hc : ∀ (u : Layer), u ∈ c.layers → u.valid)
+  (v : exactRay (output c)) {L : LabeledCore 28} : ¬Tensor.Obtained (Tensor.finalRows c) L
+'Phase2M.Coverage.order28_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.checked_table :
+  ((List.range 4).all fun z => (List.range 24).all fun l => (List.range (l + 1)).all fun i => entry z i l) = true
+'Phase2M.Coverage.checked_table' depends on axioms: [propext, Classical.choice]
+Phase2M.Coverage.limit_iff {i l z : Nat} (a : i ≤ l) (b : l ≤ 23) (k : z ≤ 3) :
+  i ≤ limit z (i + l) ↔ admissible i l (z + (l - i))
+'Phase2M.Coverage.limit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.allowed_iff (x : Bound.Paint) (z : Nat) (k : z ≤ 3) : Allowed x z ↔ pairs x ≤ limit z (pop x)
+'Phase2M.Coverage.allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.degree_coverage {rs : Grove} {m : List Nat} (h : accept rs m = true) :
+  (m = [] ∧ ∃ ds, ds ∈ nine ∧ ds.Perm (List.map leaves rs)) ∨
+    m ≠ [] ∧ ∃ ds, ds ∈ ten ∧ ds.Perm (m.length :: List.map leaves rs)
+'Phase2M.Coverage.degree_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.count_nine : nine.length = 2087
+'Phase2M.Coverage.count_nine' does not depend on any axioms
+Phase2M.Coverage.count_ten : ten.length = 3410
+'Phase2M.Coverage.count_ten' does not depend on any axioms
+Phase2M.Coverage.ordered_layout {rs : Grove} {m : Bound.Short.Block} (a : accept rs m = true) : ∃ u, Layout rs m u
+'Phase2M.Coverage.ordered_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.search9_17_eq_false : searchAt 9 17 = false
+'Phase2M.Coverage.search9_17_eq_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.choice_cover {a : Entries} {f : Nat → Nat → Result} {x : Nat}
+  (h : ∀ (q : Nat), Result.may a (f x q)) (n lo b : Nat) (l : lo ≤ x) (u : x ≤ lo + n) : Result.may a (choices f n lo b)
+'Phase2M.Coverage.Packed.choice_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.scan_cover {a : Entries} {d p i : Nat} (z : Feasible d a) (s : Stage a p i i) (t : Nat)
+  {next : Nat → Nat → Result} (ok : ∀ (q h : Nat), Stage a q (i + 1) (i + 1) → Result.may a (next q h))
+  (n j v r b : Nat) (u : Stage a v i j) (ij : i ≤ j) (endp : j + n = 10) (rem : r = Bound.sum (List.range' j n) (a i)) :
+  Result.may a (Packed.scan next d p i t n j v r b)
+'Phase2M.Coverage.Packed.scan_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.walk_cover {a : Entries} {d p i : Nat} (z : Feasible d a) (s : Stage a p i i) (n b : Nat)
+  (k : i + n = 10) : Result.may a (walk d n i p b)
+'Phase2M.Coverage.Packed.walk_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.run_cover {a : Entries} {d : Nat} (z : Feasible d a) (b : Nat) : Result.may a (run d b)
+'Phase2M.Coverage.Packed.run_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.catalogue_ok : ready catalogue = true
+'Phase2M.Coverage.Packed.catalogue_ok' depends on axioms: [propext, Classical.choice]
+Phase2M.Coverage.Packed.census_count : matrices.length = 99161
+'Phase2M.Coverage.Packed.census_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.arm_sound {p d : Nat} (t : tagged d p = true) {b c : Nat} (bad : groupReject d p b c = true) :
+  ¬Realized p
+'Phase2M.Coverage.Packed.arm_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.remaining_ok : Extends (listRows catalogue) remaining
+'Phase2M.Coverage.Packed.remaining_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.residual_count : remaining.length = 4740
+'Phase2M.Coverage.Packed.residual_count' does not depend on any axioms
+Phase2M.Coverage.Packed.crossRange_ok {rs : Grove} {m : Bound.Short.Block} {u : Bins} {p i j : Nat}
+  {x y x' y' : Bound.Short.Block} (k : Layout rs m u) (e : Matches (mult u) p) (hi : i < 10) (hj : j < 10)
+  (px : List.Perm (x ++ x') (u i)) (py : List.Perm (y ++ y') (u j)) :
+  crossRange p i j (vec u x) (vec u y) (Bound.Short.link paired x y) = true
+'Phase2M.Coverage.Packed.crossRange_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.crossTest_ok {rs : Grove} {m : Bound.Short.Block} {u : Bins} {p i j d w : Nat}
+  {x y x' y' : Bound.Short.Block} (k : Layout rs m u) (h : accept rs m = true) (e : Matches (mult u) p)
+  (tag : tagged d p = true) (hw : w < 1024) (hi : i < 10) (hj : j < 10) (ne : i ≠ j) (px : List.Perm (x ++ x') (u i))
+  (py : List.Perm (y ++ y') (u j)) (ma : x ∈ moves rs) (mb : y ∈ moves rs) :
+  crossTest d p i j (vec u x) (vec u y) (Bound.Short.link paired x y) w = true
+'Phase2M.Coverage.Packed.crossTest_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.cross_bound {rs : Grove} {m : Bound.Short.Block} {u : Bins} {p i j d w : Nat}
+  {x y x' y' : Bound.Short.Block} (k : Layout rs m u) (h : accept rs m = true) (e : Matches (mult u) p)
+  (t : tagged d p = true) (hw : w < 1024) (hi : i < 10) (hj : j < 10) (ne : i ≠ j) (bi : bit w i = false)
+  (bj : bit w j = false) (px : List.Perm (x ++ x') (u i)) (py : List.Perm (y ++ y') (u j))
+  (mx : x ∈ moves rs ∨ x' ∈ moves rs) (my : y ∈ moves rs ∨ y' ∈ moves rs) :
+  2 * Bound.Short.link paired x y ≤
+    2 * limit 2 (incident d w + vec u x % 63 + vec u y % 63) -
+      (measured p w + 2 * incident (vec u x) w + 2 * incident (vec u y) w)
+'Phase2M.Coverage.Packed.cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.fastLibrary_ok {d p : Nat} {G : Library} (h : fastLibrary G d p = true) :
+  libraryCheck G d p = true
+'Phase2M.Coverage.Packed.fastLibrary_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.center_coverage {rs : Grove} {m : Bound.Short.Block} {u : Bins} {G : Library} {d p i : Nat}
+  (k : Layout rs m u) (h : accept rs m = true) (e : Matches (mult u) p) (t : tagged d p = true)
+  (first : Bound.Check.get d 0 = 0) (ok : ValidLib G d p) (hi : i < 10) (large : 4 ≤ Bound.Check.get d i) :
+  ∃ r, r ∈ (G i).roots ∧ RealCenter rs u G d p i r
+'Phase2M.Coverage.Packed.center_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.root_sound {G : Library} {R : Relations} {P : Guard} {table n d j : Nat} {args : List Nat}
+  (u : BranchLaws R G) (old : Earlier R table n) (g : RootLaws R G d) (q : Compatible R P) {f : Claim}
+  (bad : rootStep G P d table n j args f = true) : ¬Holds R f
+'Phase2M.Coverage.Packed.root_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.divide_sound {G : Library} {R : Relations} {table n : Nat} {args : List Nat}
+  (u : BranchLaws R G) (old : Earlier R table n) {f : Claim} (bad : divideStep G table n args f = true) : ¬Holds R f
+'Phase2M.Coverage.Packed.divide_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.step_sound {G : Library} {R : Relations} {P : Guard} {d p : Nat} (b : BranchLaws R G)
+  (r : RootLaws R G d) (c : CutLaws R G d p) (g : Compatible R P) {s : Trace} {n : Nat}
+  (old : Earlier R s.conclusions n) (ok : step G P d p s n = true) : ¬Holds R (atStep s.conclusions n)
+'Phase2M.Coverage.Packed.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.trace_sound {G : Library} {R : Relations} {P : Guard} {d p : Nat} (b : BranchLaws R G)
+  (r : RootLaws R G d) (c : CutLaws R G d p) (g : Compatible R P) {s : Trace} (ok : verified G P d p s = true) : False
+'Phase2M.Coverage.Packed.trace_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.proof_sound {G : Library} {R : Relations} {d p : Nat} (b : BranchLaws R G) (r : RootLaws R G d)
+  (c : CutLaws R G d p) {j : Nat} {proofs : List Trace} (ok : proofCheck G d p j proofs = true) : False
+'Phase2M.Coverage.Packed.proof_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.overlap_sound {G : Library} {d p j : Nat} {proofs : List Trace} (l : libraryCheck G d p = true)
+  (z : proofCheck G d p j proofs = true) : ¬Realized p
+'Phase2M.Coverage.Packed.overlap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.discharged_ok : Excluded discharged
+'Phase2M.Coverage.Packed.discharged_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.discharge_order : remaining = discharged
+'Phase2M.Coverage.Packed.discharge_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.remaining_excluded : Excluded remaining
+'Phase2M.Coverage.Packed.remaining_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.residual_necessary (h : searchAt 9 17 = true) : ∃ p, p ∈ remaining ∧ Realized p
+'Phase2M.Coverage.Packed.residual_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.final_step (e : Excluded remaining) : searchAt 9 17 = false
+'Phase2M.Coverage.Packed.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.census_iff : searchAt 9 17 = true ↔ ∃ p, p ∈ matrices ∧ Realized p
+'Phase2M.Coverage.Packed.census_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.profile_codes : List.map Record.degree catalogue = List.map code profiles
+'Phase2M.Coverage.Packed.profile_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.visits : totalWeight catalogue = 99161
+'Phase2M.Coverage.Packed.visits' does not depend on any axioms
+Phase2M.Coverage.Packed.visits9 : totalWeight (List.take 2087 catalogue) = 84621
+'Phase2M.Coverage.Packed.visits9' does not depend on any axioms
+Phase2M.Coverage.Packed.visits10 : totalWeight (List.drop 2087 catalogue) = 14540
+'Phase2M.Coverage.Packed.visits10' does not depend on any axioms
+Golay.eigen_target {ψ : Wave} {p : Pa} (h : Eigen ψ p) (v : exactRay ψ) : TargetPa p
+'Golay.eigen_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.minimal_zero (w : Bits) (hw : dual w) : w = emptyW ∨ 8 ≤ bw w
+'Golay.minimal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.NetworkCapacity.outside_code {c : Circuit} {D : Tensor.Diagram} (h : Tensor.Across D (Tensor.finalRows c))
+  (f : Cut.Paint) : Bound.Enc (NetworkCapacity.rows c) (Cut.out f) (Cut.cost (Tensor.trace D) f)
+'Golay.NetworkCapacity.outside_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.touched {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {D : Tensor.Diagram} (law : Tensor.Across D (Tensor.finalRows c)) (i : Wire) :
+  1 ≤ Tensor.load D fun z => Cut.hit z (Cut.Site.leaf i)
+'Golay.Tensor.touched' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.socket (D : Tensor.Diagram) (V : List Nat) (T : List Wire) (i : Wire) (rv : V.Nodup) (rt : T.Nodup)
+  (r s : Tensor.Readout) (x : Tensor.Column)
+  (same : ∀ (p q : Tensor.Row) (j : Wire), j ≠ i → Tensor.sym (r p j) (r q j) = Tensor.sym (s p j) (s q j))
+  (diff : ∀ (p q : Tensor.Row), (Tensor.sym (r p i) (r q i) ^^ Tensor.sym (s p i) (s q i)) = Tensor.form x p q)
+  (extra : (Cut.Site → Nat) → Nat) (pending : Cut.Paint → Tensor.Row → Tensor.Row → Bool)
+  (bal : ∀ (a : Cut.Site → Nat), Tensor.load D a + extra a = Cut.slots V T a)
+  (law : ∀ (f : Cut.Paint) (p q : Tensor.Row), (Tensor.flux D f p q ^^ pending f p q) = Tensor.source r f p q)
+  (stable : ∀ (a : Cut.Site → Nat), extra (a ∘ Cut.liftAt i V.sum.succ) = extra a)
+  (inv : ∀ (f : Cut.Site → Bool), pending (f ∘ Cut.liftAt i V.sum.succ) = pending f) :
+  ∃ E W S u,
+    W.Nodup ∧
+      S.Nodup ∧
+        W.length + S.length = V.length + T.length + 1 ∧
+          (∀ (a : Cut.Site → Nat), Tensor.load E a + extra a + a u = Cut.slots W S a) ∧
+            (∀ (f : Cut.Paint) (p q : Tensor.Row),
+                (Tensor.flux E f p q ^^ pending f p q ^^ f u && Tensor.form x p q) = Tensor.source s f p q) ∧
+              ∀ (j : Wire), j ≠ i → u ≠ Cut.Site.leaf j
+'Golay.Tensor.socket' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.Tensor.signed_contraction {c : Circuit} (hc : ∀ (l : Layer), l ∈ c.layers → l.valid) (v : exactRay (output c))
+  {D : Tensor.Diagram} (h : Tensor.Across D (Tensor.finalRows c)) : Tensor.ExactNetwork D
+'Golay.Tensor.signed_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.terminal_cut {ψ : Wave} {F : Bound.Family} (h : Bound.Strong ψ F) (r : exactRay ψ) {s : Bits} {z : Nat}
+  (e : Bound.Enc F s z) (small : bw s ≤ 6) : bw s ≤ z
+'Bound.terminal_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.Short.restrict {F : Bound.Family} {ψ : Wave} {g : Bound.Net} (strong : Bound.Strong ψ F) (exact' : exactRay ψ)
+  (r : Bound.Short.Routes F g []) (le : ∀ (e : Bound.Edge), e ∈ g → e.w ≤ 2) (m : Nat)
+  (mx : ∀ (e : Bound.Edge), e ∈ g → e.w ≤ m) (f : Bound.Paint) (h : Nat) (lo : Bound.inside g f ≤ h)
+  (hi : h ≤ Bound.touch g f) :
+  (∃ s, bw s = h ∧ Bound.Enc F s (Bound.cut g f)) ∧
+    (Bound.cut g f + 2 ≤ h → h ≤ 10 → m * 8 + h ≤ m * h + Bound.inside g f)
+'Bound.Short.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound.Short.capacity {ψ : Wave} {F : Bound.Family} {s : Bits} {z : Nat} (h : Bound.Strong ψ F) (r : exactRay ψ)
+  (e : Bound.Enc F s z) (small : bw s ≤ 10) : bw s ≤ z + 2
+'Bound.Short.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Ports.pivot_cover {s l : Bits} (sl : Bound.Short.On s l) :
+  ∃ p t,
+    Phase2M.Ports.Frame p t ∧
+      Bound.Short.On s t ∧
+        Bound.Short.On t l ∧ (∀ (x : Bits), dual x → Bound.Short.On x t → Bound.Short.On x s) ∧ Phase2M.Ports.Spans p l
+'Phase2M.Ports.pivot_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Ports.pivot_bound {ψ : Wave} {F : Bound.Family} {l p : Bits} (h : Bound.Strong ψ F) (r : exactRay ψ)
+  (all : Phase2M.Ports.Spans p l) (big : 11 ≤ bw l) : Phase2M.Omission.rankFloor (bw l) ≤ bw p
+'Phase2M.Ports.pivot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Ports.pivot_cost {ψ : Wave} {F : Bound.Family} {s t p : Bits} (h : Bound.Strong ψ F) (r : exactRay ψ)
+  (f : Phase2M.Ports.Frame p t) (keep : ∀ (x : Bits), dual x → Bound.Short.On x t → Bound.Short.On x s) {k : Nat}
+  (pin : Phase2M.Ports.Pins s k) {b : Nat} (enc : Bound.Enc F t b) : bw p ≤ b + k
+'Phase2M.Ports.pivot_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Ports.two_dual {x y s : Bits} (hx : dual x) (hy : dual y) (ax : Bound.Short.On x s) (ay : Bound.Short.On y s)
+  (nx : x ≠ emptyW) (ny : y ≠ emptyW) (small : bw s ≤ 11) : x = y
+'Phase2M.Ports.two_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Ports.pin_one (s : Bits) (h : bw s ≤ 11) : Phase2M.Ports.Pins s 1
+'Phase2M.Ports.pin_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Components.budget37_routed {F : Bound.Family} {ψ : Wave} (s : Bound.Strong ψ F) (e : exactRay ψ)
+  (v : Bound.Realized F 37) : Phase2M.Components.At28 F
+'Phase2M.Components.budget37_routed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.cross_four {rs : Grove} {m : Bound.Short.Block} {u : Bins} {p i j d w : Nat}
+  {x y x' y' : Bound.Short.Block} (k : Layout rs m u) (h : accept rs m = true) (e : Matches (mult u) p)
+  (t : tagged d p = true) (hw : w < 1024) (hi : i < 10) (hj : j < 10) (ne : i ≠ j) (bi : bit w i = false)
+  (bj : bit w j = false) (px : List.Perm (x ++ x') (u i)) (py : List.Perm (y ++ y') (u j)) (ma : x ∈ moves rs)
+  (mb : y ∈ moves rs) :
+  have ok := fun a b =>
+    measured p w + 2 * incident (vec u a) w + 2 * incident (vec u b) w + 2 * Bound.Short.link paired a b ≤
+      2 * limit 2 (incident d w + vec u a % 63 + vec u b % 63);
+  ok x y ∧ ok x y' ∧ ok x' y ∧ ok x' y'
+'Phase2M.Coverage.Packed.cross_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.cross_split {rs : Grove} {m : Bound.Short.Block} {u : Bins} {p i j : Nat}
+  {x y x' y' : Bound.Short.Block} (k : Layout rs m u) (e : Matches (mult u) p) (hi : i < 10) (hj : j < 10)
+  (px : List.Perm (x ++ x') (u i)) (py : List.Perm (y ++ y') (u j)) :
+  Bound.Check.get (vec u x) j = Bound.Short.link paired x y + Bound.Short.link paired x y' ∧
+    Bound.Check.get (vec u y) i = Bound.Short.link paired x y + Bound.Short.link paired x' y ∧
+      cell p i j =
+        Bound.Short.link paired x y + Bound.Short.link paired x y' + Bound.Short.link paired x' y +
+          Bound.Short.link paired x' y'
+'Phase2M.Coverage.Packed.cross_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.cross_entries {rs : Grove} {m : Bound.Short.Block} {u : Bins} {p i j : Nat}
+  {x y x' y' : Bound.Short.Block} (k : Layout rs m u) (e : Matches (mult u) p) (hi : i < 10) (hj : j < 10)
+  (px : List.Perm (x ++ x') (u i)) (py : List.Perm (y ++ y') (u j)) :
+  have r := Bound.Short.link paired x y;
+  have a := Bound.Check.get (vec u x) j;
+  have b := Bound.Check.get (vec u y) i;
+  Bound.Short.link paired x y = r ∧
+    Bound.Short.link paired x y' = a - r ∧
+      Bound.Short.link paired x' y = b - r ∧ Bound.Short.link paired x' y' = cell p i j + r - (a + b)
+'Phase2M.Coverage.Packed.cross_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.library_ok {G : Library} {d p : Nat} (h : libraryCheck G d p = true) :
+  tagged d p = true ∧ Bound.Check.get d 0 = 0 ∧ ValidLib G d p
+'Phase2M.Coverage.Packed.library_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.NetworkCapacity.impossible36 {F : Bound.Family} {ψ : Wave} (h : Bound.Strong ψ F) (r : exactRay ψ)
+  (v : Bound.Realized F 36) : False
+'Golay.NetworkCapacity.impossible36' depends on axioms: [propext, Classical.choice, Quot.sound]
+A50.Five.correct : exactRay (output A50.Five.circuit)
+'A50.Five.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.prefer_laws {R : Relations} {G : Library} {d p j : Nat} (h : RootLaws R G d)
+  (b : BranchLaws R G) (c : CutLaws R G d p) (hj : j < 10) (big : 4 ≤ Bound.Check.get d j) :
+  ∃ v, v ∈ (G j).roots ∧ ∃ S, RootLaws S G d ∧ BranchLaws S G ∧ CutLaws S G d p ∧ Compatible S (prefer j v)
+'Phase2M.Coverage.Packed.prefer_laws' depends on axioms: [propext, Classical.choice]
+Bound.Check.sound (n a b t : Nat) (ok : Bound.Check.check n a b t = true) : Bound.Check.Blocked a b
+'Bound.Check.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Golay.LabeledCore.core_vertices_ge_25 {B : Nat} (H : LabeledCore B) : 25 ≤ B
+'Golay.LabeledCore.core_vertices_ge_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Ports.dual_self_orthogonal {x : Bits} (hx : dual x) : Orth x
+'Phase2M.Ports.dual_self_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.branch_laws {rs : Grove} {m : Bound.Short.Block} {u : Bins} {d p : Nat} (k : Layout rs m u)
+  (h : accept rs m = true) (e : Matches (mult u) p) (t : tagged d p = true) (G : Library) :
+  BranchLaws (actual rs u G d p) G
+'Phase2M.Coverage.Packed.branch_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.root_laws {rs : Grove} {m : Bound.Short.Block} {u : Bins} {G : Library} {d p : Nat}
+  (k : Layout rs m u) (h : accept rs m = true) (e : Matches (mult u) p) (t : tagged d p = true)
+  (first : Bound.Check.get d 0 = 0) (ok : ValidLib G d p) : RootLaws (actual rs u G d p) G d
+'Phase2M.Coverage.Packed.root_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase2M.Coverage.Packed.represent_actual {rs : Grove} {m : Bound.Short.Block} {u : Bins} {i d p : Nat} {a : Limb}
+  {g : Packed.Pool} (k : Layout rs m u) (h : accept rs m = true) (e : Matches (mult u) p) (t : tagged d p = true)
+  (ok : ValidPool d p i g) (r : RealArm rs u i a) : ∃ x, Represent u i g a x
+'Phase2M.Coverage.Packed.represent_actual' depends on axioms: [propext, Classical.choice, Quot.sound]

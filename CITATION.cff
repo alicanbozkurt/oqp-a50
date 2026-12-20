@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite Ali Can Bozkurt, the title and version of the paper and its companion proof. See proof/README.md for the upstream works and their terms."
+title: "A Formally Verified 38-CNOT Lower Bound for Preparing the Quantum Golay Logical Zero"
+version: "1.0.0"
+authors:
+  - family-names: Bozkurt
+    given-names: Ali Can
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0006-7073-3084"
+repository-code: "https://github.com/alicanbozkurt/oqp-a50"
+url: "https://github.com/alicanbozkurt/oqp-a50/tree/v1.0.0"
+license: CC-BY-4.0
+abstract: "We prove that every exact ancilla-free Clifford preparation of the logical zero of the [[23,1,7]] quantum Golay code requires at least 38 CNOT gates, irrespective of depth. Two reductions lead to a common finite obstruction. The first applies directly to a circuit. The second gives a lower bound of 53 internal sites for a minimum network of local commutation constraints. A simultaneous cut inequality restricts the possible arrangements of paired terminal ends in a forest. We exclude these arrangements by a complete enumeration of compressed adjacency matrices and by retaining the correlations between pairs of branch cuts. Lean verifies both reductions and the shared exclusion."
+keywords:
+  - "quantum Golay code"
+  - "stabilizer state preparation"
+  - "CNOT lower bound"
+  - "Lean 4"
+  - "computer-assisted proof"
+  - "Open Quantum Problems A50"
+preferred-citation:
+  type: generic
+  title: "A Formally Verified 38-CNOT Lower Bound for Preparing the Quantum Golay Logical Zero"
+  authors:
+    - family-names: Bozkurt
+      given-names: Ali Can
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0006-7073-3084"
+  doi: "10.5281/zenodo.25442589"
+  url: "https://doi.org/10.5281/zenodo.25442589"
+  version: "1.0.0"
+  notes: "Preprint with supplementary Lean proof and reproducibility package."

@@ -1,0 +1,47 @@
+{
+  "title": "A Formally Verified 38-CNOT Lower Bound for Preparing the Quantum Golay Logical Zero",
+  "upload_type": "publication",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Bozkurt, Ali Can",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0006-7073-3084"
+    }
+  ],
+  "description": "<p>We prove that every exact ancilla-free Clifford preparation of the logical zero of the [[23,1,7]] quantum Golay code requires at least 38 CNOT gates, irrespective of depth. Two reductions lead to a common finite obstruction. The first applies directly to a circuit. The second gives a lower bound of 53 internal sites for a minimum network of local commutation constraints. A simultaneous cut inequality restricts the possible arrangements of paired terminal ends in a forest. We exclude these arrangements by a complete enumeration of compressed adjacency matrices and by retaining the correlations between pairs of branch cuts. Lean verifies both reductions and the shared exclusion.</p><p>The supplementary package contains the proof index, Lean sources, finite certificates, generation scripts and verification logs. Its verifier retrieves a pinned dependency from Brett Kuprel. The paper credits Anson Ye, Tolga Mert Gülebay and Brett Kuprel. This is partial progress on Open Quantum Problems A50.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "quantum Golay code",
+    "stabilizer state preparation",
+    "CNOT lower bound",
+    "Lean 4",
+    "computer-assisted proof",
+    "Open Quantum Problems A50"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/alicanbozkurt/oqp-a50/tree/v1.0.0",
+      "relation": "isSupplementedBy"
+    },
+    {
+      "identifier": "https://openquantumproblems.com/p/A50",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://github.com/ansonye42/golay-depth-five/tree/f4828a33fb342f7388dc00fabd3dbfb62d2e60ae",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/Kuprel/oqm-a50/tree/f20f6764e3a299194ce650d8b66b70e0c51f4710",
+      "relation": "requires"
+    },
+    {
+      "identifier": "10.5281/zenodo.24938991",
+      "relation": "references"
+    }
+  ],
+  "publication_type": "preprint"
+}

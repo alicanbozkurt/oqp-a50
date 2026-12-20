@@ -1,0 +1,101 @@
+{
+  "version": "1.0.0",
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "commit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+    "external_imports": [
+      "Std"
+    ],
+    "checker": "leanchecker from this toolchain",
+    "flags": [
+      "-DautoImplicit=false",
+      "-DwarningAsError=true"
+    ]
+  },
+  "python": "CPython 3.12.14, standard library",
+  "rust": {
+    "release": "1.100.1",
+    "commit": "20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+    "edition": "2021",
+    "tested_host": "x86_64-pc-windows-gnu",
+    "crates": []
+  },
+  "paper": {
+    "compiler": "Tectonic 0.17.0+20260731",
+    "bundle": "default_bundle_v33",
+    "document": "paper/main.tex"
+  },
+  "sources": {
+    "Ye": {
+      "repository": "https://github.com/ansonye42/golay-depth-five",
+      "commit": "f4828a33fb342f7388dc00fabd3dbfb62d2e60ae",
+      "prefix": "Golay-Opt5/"
+    },
+    "Kuprel": {
+      "repository": "https://github.com/Kuprel/oqm-a50",
+      "commit": "f20f6764e3a299194ce650d8b66b70e0c51f4710",
+      "generator": "lower37/certificate.py",
+      "generator_sha256": "5343b129b412a4355af8297c2b2050a6de94f1eaf22171a43a8d3ac4639aecc7"
+    },
+    "Ali Can Bozkurt": {
+      "affiliation": "Independent Researcher",
+      "module_ledger_sha256": "2e4ed1c480f71a5b73d7488704738e3dc96f90d971d960f9966e7dc4a26189db",
+      "snapshot_sha256": "5fb9d096fbc3d972b4b81db2c09e996688e47237fc7471f726f2b6437a3e644f",
+      "original_proof_ledger_sha256": "c4b3435d1e639a1b6e1b98511b2a421b051d64af65253f9c303730129935a6e2",
+      "generator_origins": {
+        "proofs/scripts/census_hints.py": {
+          "packaged_as": "verification/generators/census_hints.py",
+          "sha256": "3039cb10acd6f1662af5d135ba774a657928dd91f2b607f0367a6560eeca7cd6"
+        },
+        "proofs/scripts/gen_heptad_tables.py": {
+          "packaged_as": "verification/generators/gen_heptad_tables.py",
+          "sha256": "847e61453753347a33f8832587fa92cfecb5d608328fae0d991c6f99f5642012"
+        },
+        "proofs/scripts/generate_arms.py": {
+          "packaged_as": "verification/generators/generate_arms.py",
+          "sha256": "175924adbcb5a2251da2136eab6a90ea62d34b58ea7fdc51191205dbfabbb95f"
+        },
+        "proofs/scripts/generate_census.py": {
+          "packaged_as": "verification/generators/generate_census.py",
+          "sha256": "95227127e5f059b5f4419ff2b785df16a6bd3b216b03366a3e41e2827505ffc9"
+        },
+        "proofs/scripts/generate_overlap.py": {
+          "packaged_as": "verification/generators/generate_overlap.py",
+          "sha256": "a9c3140758bdca21b99ced0607686f21e79dab64cb2f365d2dc13dd61ea4162f"
+        },
+        "proofs/scripts/generate_traces.py": {
+          "packaged_as": "verification/generators/generate_traces.py",
+          "sha256": "9b25a4b0cd5e2a82f1291fc41c5baa31944df50763d3a75df3181ec24999de93"
+        },
+        "verification/independent/a50_core_heptad_discharge.py": {
+          "packaged_as": "verification/generators/hints/a50_core_heptad_discharge.py",
+          "sha256": "94653d620457b3ef55792fe19c447f8987c451ce343da193835f552966b63da6"
+        },
+        "verification/independent/arm_hints.rs": {
+          "packaged_as": "verification/generators/hints/arm_hints.rs",
+          "sha256": "87968a2fc71892de01efe6c06f41b5bb2eda3733f3194db41917b7402dbdfc64"
+        },
+        "verification/independent/census_hints.rs": {
+          "packaged_as": "verification/generators/hints/census_hints.rs",
+          "sha256": "5edd90a2ef05b0afa5bbcc23106f6f2ca63d789a2f27f1ebdf73e1a02da7496d"
+        },
+        "verification/independent/check_overlap_trace.py": {
+          "packaged_as": "verification/generators/hints/check_overlap_trace.py",
+          "sha256": "6435c94705540db7377dc9875b1057985d8b06670a0d43c4d7006fe2f4c0a0df"
+        },
+        "verification/independent/check_pools.py": {
+          "packaged_as": "verification/generators/hints/check_pools.py",
+          "sha256": "51ad09195654ddd2f95a7f777a7464eda5c2712c9c96b7849d0661563a0fa9a0"
+        },
+        "verification/independent/overlap_pools.rs": {
+          "packaged_as": "verification/generators/hints/overlap_pools.rs",
+          "sha256": "1f11f416910b089ca624b40d1ff24ba9861e34d860e37f4e6e7cfa35acdd779c"
+        },
+        "verification/independent/overlap_trace.rs": {
+          "packaged_as": "verification/generators/hints/overlap_trace.rs",
+          "sha256": "ac40c765f07cd1167c8c4ad789aef70d42f4184c29613a03351e58bc2514a846"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,563 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[a4paper,margin=28mm,top=25mm,bottom=27mm]{geometry}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdfauthor={Ali Can Bozkurt},
+ pdftitle={A Formally Verified 38-CNOT Lower Bound for Preparing the Quantum Golay Logical Zero},
+ pdfsubject={Quantum information theory, Open Quantum Problems A50}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\id}[1]{{\small\ttfamily\detokenize{#1}}}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\enc}{\operatorname{Enc}}
+\newcommand{\real}{\operatorname{Realized}}
+\newcommand{\search}{\operatorname{searchAt}}
+\newcommand{\false}{\mathsf{false}}
+\newcommand{\true}{\mathsf{true}}
+\newcommand{\issue}[1]{\href{https://github.com/jpbruneton/open_quantum_problems/issues/#1}{\##1}}
+\setlength{\emergencystretch}{1.2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+\title{A Formally Verified 38-CNOT Lower Bound for\\
+Preparing the Quantum Golay Logical Zero}
+\author{Ali Can Bozkurt\\[3pt]\normalsize Independent Researcher}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent
+We prove that every exact ancilla-free Clifford preparation of the
+logical zero of the $[[23,1,7]]$ quantum Golay code requires at least
+38 CNOT gates, irrespective of depth. Two reductions lead to a common
+finite obstruction. The first applies directly to a circuit. The second
+gives a lower bound of 53 internal sites for a minimum network of
+local commutation constraints. A simultaneous cut inequality restricts
+the possible arrangements of paired terminal ends in a forest.
+We exclude these arrangements by a complete enumeration of compressed
+adjacency matrices and by retaining the correlations between pairs of
+branch cuts. Lean verifies both reductions and the shared exclusion.
+\end{abstract}
+
+\section{Introduction}
+
+Paetznick and Reichardt studied the preparation of Golay ancillas
+in fault-tolerant computation~\cite{pr}. Subsequent constructive work
+includes graph decimation~\cite{doherty} and the search of
+Ganesan~\cite{ganesan}. Problem A50~\cite{a50} asks for the minimum
+CNOT count at each allowed depth in a fixed ancilla-free model.
+
+G\"ulebay exhibited preparations with 45 CNOTs in five layers and
+43 in six~\cite{gulebay}. Ye proved that four layers cannot
+suffice~\cite{ye}. Kuprel obtained a five-layer circuit with 44 CNOTs
+and a universal lower bound of 37~\cite{kuprel}. We strengthen
+the latter bound by one gate.
+
+\paragraph{Circuit model.}
+Identify wire $i$ with the coefficient of $x^i$, for $0\le i<23$.
+Let $C\subseteq\F^{23}$ be spanned by the coefficient vectors of
+$x^j g(x)$ for $0\le j<12$, where
+\[
+ g(x)=1+x^2+x^4+x^5+x^6+x^{10}+x^{11}.
+\]
+The rows have distinct leading degrees, so $\dim C=12$ and
+$U=C^\perp$ has dimension 11. The required transformation, up to
+global phase, is
+\[
+ |0\rangle^{\otimes23}\longmapsto
+ |0_L\rangle=2^{-11/2}\sum_{u\in U}|u\rangle .
+\]
+A circuit consists of directed CNOTs on arbitrary pairs of distinct
+wires, arranged in layers of disjoint pairs. Arbitrary single-qubit
+Cliffords are free before, between and after layers. Only these
+operations on the 23 data wires are allowed. In particular there are
+no ancillas, measurements, resets or postselection. The equality is
+exact in the indicated wire order.
+
+Write $G(c)$ for the sum of the layer sizes of a circuit $c$.
+Let $g(D)$ be the minimum of this sum over successful preparations
+of depth at most $D$, with $\min\varnothing=\infty$. Write
+$g(\infty)$ for the minimum without a depth bound.
+
+\begin{theorem}\label{thm:main}
+Every circuit $c$ preparing $|0_L\rangle$ in this model satisfies
+$G(c)\ge38$.
+\end{theorem}
+
+We exclude both physical circuits of cost 37 and minimum networks
+of 51 internal sites. The two reductions share the finite exclusion
+in Section~\ref{sec:census}. The proof index gives the Lean references.
+
+\section{Two reductions to a graph with marked edges}
+
+For a family $F$ of Pauli words indexed by 23-bit strings,
+ignore phases in taking binary differences. Say that $F$ is
+\emph{strong} for a state if the difference for any two distinct
+indices is a nonidentity Pauli having that state as an eigenvector.
+For a set $S$ of outputs, $\enc(F,S,b)$ means that the restriction
+of $F$ to $S^c$ is determined by a code of $k$ bits with
+$k+|S|\le23+b$.
+
+We use Kuprel's predicate $\real(F,n)$~\cite{kuprel}. It provides a
+multigraph of unmarked edges with the outputs placed at distinct vertices of degree at
+most one. Every other nonisolated vertex is trivalent. The graph
+satisfies
+\begin{equation}\label{eq:budget}
+ |E|+\sum_{\text{outputs }q}\deg(q)=3n,
+\end{equation}
+and every vertex set with output set $S$ and $b$ crossing edges
+satisfies $\enc(F,S,b)$. In particular $n$ is determined by graph
+counts.
+
+\paragraph{Physical circuits.}
+If $G(c)\le37$, Kuprel's theorem gives $G(c)=37$.
+Propagating the input $Z$ words through $c$ gives a strong family
+with $\real(F,37)$ by \id{Bound.represent}, without a minimality hypothesis.
+
+\paragraph{Commutation networks.}
+Index rows by the input $Z$ words. For row $p$ write $r_i(p)$ for
+its propagated output Pauli at wire $i$. The binary symplectic form
+is $[(x,z),(x',z')]=xz'+zx'$. A network has internal sites with
+at most three incidences, one terminal per output with at most
+one incidence, and a single-qubit Pauli label $\lambda_e(p)$ for
+each bond $e$ and row $p$. A loop uses two incidences. We require
+for every set $W$ of sites and every pair of rows
+\begin{equation}\label{eq:flux}
+ \sum_{e\in\delta W}[\lambda_e(p),\lambda_e(q)]
+   =\sum_{i:\,\mathrm{out}_i\in W}[r_i(p),r_i(q)]\quad\text{in }\F .
+\end{equation}
+
+A CNOT from $a$ to $b$ changes $z_a$ to $z_a+z_b$ and $x_b$ to
+$x_b+x_a$. The change in the commutator at each of these wires is
+$x_a(p)z_b(q)+z_b(p)x_a(q)$, the form of the common bond
+$(x_a,z_b)$. A local Clifford preserves the commutator. The first
+use of a wire accounts for its terminal, and each subsequent use
+adds one internal site and a temporal bond. Summing local identities
+cancels internal bonds in pairs. Every terminal must be touched, so
+the construction has $N_0=2G(c)-23$ internal sites
+(\id{Golay.Tensor.circuit_network}).
+
+Minimize the number $N$ of internal sites over finite diagrams with
+these incidence bounds satisfying~\eqref{eq:flux} for the fixed rows.
+This minimum exists by the circuit construction and well-ordering.
+
+In the signed model each site carries a pure stabilizer tableau.
+Each terminal has one visible pin in addition to its bond incidence.
+Retain the rows of the product tableau whose binary Pauli labels agree
+at the two ends of every bond. Their visible words and phases must be
+exactly $\{(X(u)Z(w),+1):u\in U,\,w\in C\}$, including the identity.
+The theorem \id{Minimum.signed} gives a signed minimum. Conversely,
+lifting target rows through a signed network yields~\eqref{eq:flux}
+on the same graph. The bound concerns only these specified models.
+General tensor networks are outside its scope.
+
+\begin{lemma}\label{lem:min}
+For the minimum network, $N=B+23$ with $B$ even and $B\ge28$.
+If $N=51$, a strong family satisfies $\real(F,37)$.
+\end{lemma}
+\begin{proof}
+The minimum-core theorem gives a labeled core of even order $B=N-23$.
+Summing the heptad incidence inequalities over the core cancels the
+antisymmetric transfers. The extension charges have nonpositive sum
+and the total load is 46. Thus $54\cdot46\le102B$, so $B\ge25$ and
+parity gives $B\ge26$.\footnote{See \id{Golay.Tensor.minimum_core}
+and \id{Golay.LabeledCore.core_vertices_ge_25}.}
+
+For a cut separating $S$ from $S^c$, concatenate the labels on
+$S^c$ with the $b$ crossing labels. By~\eqref{eq:flux} the resulting
+words commute pairwise. Nondegeneracy of the symplectic form bounds
+the dimension of their isotropic span by $23-|S|+b$. This yields
+$\enc(F,S,b)$. The minimum saturates the slots, so $2|E|=3N+23$.
+Consequently~\eqref{eq:budget} holds with $2n=N+23$, giving
+$\real(F,n)$ by \id{Golay.NetworkCapacity.realized}.
+
+At $B=26$, the parameter is $n=36$. The reduction
+\id{Minimum.order26_impossible} applies Kuprel's finite graph
+obstruction \id{Bound.Check.impossible} to these data. Thus
+$B\ge28$ by parity. At $B=28$ the same accounting gives $n=37$,
+independently of the cost of the circuit supplying the rows.
+\end{proof}
+
+\paragraph{The shared graph.}
+Both arguments now apply Kuprel's reductions at budget 37.
+For the minimum argument we start again from the unmarked diagram.
+We do not identify the routed graph with the earlier labeled core.
+The routing invariant carries the cut
+encodings through contractions, recording outputs as edge weights.
+At this budget the resulting cubic multigraph has 28 vertices
+and 42 edges carrying weights in $\{0,1,2\}$ of total 23.
+Write $t$ for the number of double weights and $A$ for the number of
+vertices having no zero-weight incidence. Summing the local inequalities
+cancels opposite port transfers and gives
+\[
+ 736+6(3t+2A)\le 30\cdot28,\qquad 3t+2A\le17 .
+\]
+Replace each double edge weight by two unit edges in series. There
+are now $28+t$ vertices, $19+t$ unmarked edges and 23 marked units.
+The price of a vertex with no unmarked end is $5-\deg$, and zero
+otherwise. Subdivision adds three per split. Total price is at most 17.
+The two applications use the same estimate, \id{general_price}.
+
+\section{Simultaneous cuts and paired trees}
+Choose a set of vertices. Let $i$ count marked units internal to it,
+$\ell$ the units touching it, and $z$ the unmarked edges crossing it. The
+selected ends have volume $v=i+\ell$. Define
+\[
+R(m)=
+\begin{cases}
+m & 0\le m\le6,\\
+m-1 & 7\le m\le10,\\
+9 & m=11,\\
+10 &12\le m\le15,\\
+11 &16\le m\le23 .
+\end{cases}
+\]
+\begin{lemma}\label{lem:rank}
+Every vertex set in the expanded routed graph satisfies
+\begin{equation}\label{eq:rank}
+ R(\ell)+R(23-i)\le 11+b,\qquad b=z+\ell-i .
+\end{equation}
+\end{lemma}
+\begin{proof}
+For this one set, \id{route_interval} supplies fixed
+masks $I\subseteq L$ of sizes $i,\ell$ with
+$\enc(F,T,b)$ for \emph{every} $I\subseteq T\subseteq L$.
+To see why the masks can be shared, use Kuprel's routing predicate
+with binary sequences as colors. Internal and external units have
+constant colors. A crossing unit numbered $j$ receives a varying color
+starting with $0,1$, with coordinate $m+2$ the $j$th bit of $m$.
+The histogram condition, tested on single colors, preserves each
+multiplicity. Each assigned varying color occurs once. The first two coordinates
+give $I,L$, and the remaining coordinates realize all intermediate
+choices. The crossing cost is the same in every coordinate.
+
+Assume $i\le11$. If $\ell\le10$, the code on $L$ gives $\ell\le b$ if $\ell\le6$, and $\ell\le b+2$
+otherwise (\id{Bound.terminal_cut}, \id{Bound.Short.capacity}).
+In the latter case $\ell=b+2$ forces $i\ge8$ by
+\id{Bound.Short.restrict}. Substitution in $R$ gives~\eqref{eq:rank}
+in each case.
+
+For $\ell\ge11$, choose a column basis on $I$ in a generator
+matrix of $U$ and extend it to a basis $P$ on $L$. Put $T=I\cup P$.
+For each new pivot a word in $U$ can be chosen to equal one there
+and zero at the other pivots, hence zero on $I$. Since $U$ is
+self-orthogonal, every word in $U$ supported on $T$ vanishes at
+each new pivot. Thus its support lies in $I$ (\id{pivot_cover}).
+The kernel of projection of $U$ onto $L$ is supported on $23-\ell$
+sites. A subcode supported on at most seven sites is zero, by the
+dual minimum weight eight. On at most eleven sites it has dimension
+at most one, since two distinct nonzero words and their sum have
+total weight at least 24 and each site contributes at most two.
+On twelve sites, imposing one further zero gives dimension at most
+one, hence the original dimension is at most two. Rank-nullity
+gives $R(\ell)\le |P|$ (\id{pivot_bound}).
+
+Similarly, the shortened dual on $I$ needs
+$k=0$ distinguishing bits if $i\le7$ and at most $k=1$ otherwise.
+For equal outside codes the Pauli difference has $X$ part
+in $U$ and $Z$ part in $C$ by \id{Golay.eigen_target}.
+The $k$ pin tests distinguish the possible $X$ restrictions. Testing the $Z$ part on
+$T\setminus P$ suffices since no nonzero $C$ word is supported
+on $P$. The strong-family condition distinguishes all $2^{23}$ inputs.
+Thus $23\le23+b-|T|+k+|T|-|P|$, or $|P|\le b+k$ (\id{pivot_cost}). Since
+$R(23-i)=11-k$ with these choices, \eqref{eq:rank} follows.
+For $i>11$ the complement has parameters $23-\ell,23-i,z$ and gives the
+same inequality.
+\end{proof}
+
+\paragraph{Exact caps.}
+Let $L_z(v)$ denote the tabulated maximum allowed internal count.
+The equivalence between \eqref{eq:rank} and $i\le L_z(i+\ell)$ is checked
+for all $4\sum_{\ell=0}^{23}(\ell+1)=1,200$ cases with $0\le z\le3$ and
+$0\le i\le \ell\le23$ by \id{checked_table} and \id{limit_iff}.
+The checker below needs $z=0,1,2$.
+
+\paragraph{Forest coverage.}
+Initially each marked end is a tip. Peel a vertex of unmarked
+degree one, joining its two arms into a binary fork at its neighbor. The invariant preserves the terminal ends, the price bound
+and realizable cuts for the remaining arms. Each step deletes one
+vertex and one unmarked edge. When peeling stops, the nonisolated
+vertices all have unmarked degree at least two. Counting ends therefore
+leaves at least $(28+t)-(19+t)=9$ isolated roots. Keep nine trees.
+All other parts, including any cycles, form one possibly empty remainder.
+A root has three arms or consists of two single ends. Rerooting across
+an arm containing more than half the ends decreases the largest arm
+size, giving a centered root. The charge for a tree of size $d$ is
+$3$ at $d=2$, $2$ at $d=3$ and $0$ for $d\ge4$. The nine charges
+sum to at most 17.
+See \id{terminal}, \id{extract} and \id{center}.
+
+Label the 46 end occurrences bijectively so that $j$ and $j+23$ are
+mates for $0\le j<23$. Coincident ends retain distinct labels.
+Flipping any union of whole groups costs zero unmarked crossings.
+The tips below each fork form a branch realized by a cut of cost at most one.
+A symmetric difference of cuts costs at most their sum since each
+edge crossing the result crosses at least one constituent cut.
+We require the cap for every
+whole-group flip combined with zero, one or two branch flips, as well
+as the shape, permutation, number and price conditions above.
+
+The specification $\search(9,17)$ tries all tag orders, parses binary
+arms of nine roots, and leaves the suffix unrestricted. Recursion
+budget 46 suffices because every arm has at most 46 tips and a proper
+child has fewer. By \id{label_all}, \id{cube_of_forest}, \id{complete}
+and \id{search_iff}, the specification accepts exactly when such a
+labeled forest passes the test. The argument uses only the necessity of these tests for circuits.
+
+\section{Exhaustion by compressed adjacency}\label{sec:census}
+Let $A_{jk}$ count ends in slot $j$ whose mates are in slot $k$.
+The matrix is symmetric with even diagonal, row sums $d_j$ and total
+46. A loop contributes twice. For every set of slots $W$,
+\begin{equation}\label{eq:whole}
+ M(W):=\sum_{j,k\in W} A_{jk}\le 2 L_0(d(W)),\qquad
+ d(W)=\sum_{j\in W}d_j .
+\end{equation}
+Sort by increasing degree and, within ties, by decreasing incidence
+to earlier rows at the first differing row. The theorem
+\id{ordered_layout} provides such a layout. The remainder can occupy
+any slot. A slot of size zero or one must be the remainder. Otherwise
+exempting a smallest slot minimizes the total charged price since
+the charge is nonincreasing. This gives a necessary profile test
+even when the actual remainder is larger. The counts below follow from
+\id{count_nine}, \id{count_ten}, \id{visits9} and \id{visits10}.
+
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Remainder & Degree profiles & Matrix visits\\
+\midrule
+Empty & 2,087 & 84,621\\
+Nonempty & 3,410 & 14,540\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Complete traversal.}
+In \id{Phase2M.Coverage.Packed}, a hint selects a cut and subproof
+offsets. The checker derives each cell range. Given residual
+row sum $r$, let $H$ be the sum of upper allowances for later cells and
+$U'$ the current upper bound from row and column capacity, cut slack and
+the tie rule. With step $s=2$ on the diagonal and $s=1$ elsewhere,
+the checker enumerates
+\[
+ A_{jk}=s x,\qquad
+ \left\lceil\frac{\max(0,r-H)}s\right\rceil\le x\le
+ \left\lfloor\frac{U'}s\right\rfloor .
+\]
+An off-diagonal entry inside a tested cut consumes twice its value
+in \eqref{eq:whole}. Bounds obtained this way preserve every feasible
+completion. Six-bit digits suffice for the incidence counts, and
+masked digit sums are recovered modulo 63 because $64\equiv1\bmod63$
+and at most 46 ends contribute. For arbitrary hints, induction on choices, cells and rows proves
+that a feasible matrix is visited or the checker reports a failed
+rejection. Each failure contributes $10^8$ to the weight. The
+verified total of 99,161 therefore excludes all failures. The
+sorted profile list is checked exactly. Counts refer to visits,
+with possible repetition (\id{run_cover}, \id{census_iff}).
+
+\paragraph{Single-tree test.}
+Represent a side at slot $j$ by the vector $q$ counting its ends
+according to the slots of their mates. A tip has the corresponding
+unit vector. At a fork add the child vectors. The checker verifies
+the required tips and all unordered pairs of retained vectors, including
+a vector paired with itself. It checks coordinate bounds, the half-size
+condition for centered branches and one-cut obstructions on either
+orientation. For example, if $j\notin W$, a nontrivial side of size
+$|q|=\sum q_k$ must obey
+\[
+ M(W)+2q(W)\le 2 L_1(d(W)+|q|),
+ \qquad q(W)=\sum_{k\in W}q_k .
+\]
+Omitted internal pairs can only increase the count on the left.
+The complementary orientation uses $A_{j*}-q$.
+Induction covers each genuine branch. A tree of size at least three
+needs a central triple. Rejection requires a failed slot known to be
+a tree, or two failures competing for the single exemption. By \id{arm_sound}, \id{remaining_ok} and
+\id{residual_necessary}, a successful forest must still be represented
+in the ordered list of 4,740 remaining visits.
+
+\paragraph{Correlated cuts.}
+Two descendant tip sets in a rooted tree are nested or disjoint.
+Their symmetric difference corresponds to subtraction or addition. For sides in different slots $j,k$ write
+$q,r$ for the two vectors, $a=q_k$, $b=r_j$ and $m=A_{jk}$.
+If $t$ links join the chosen sides, the four intersection counts are
+\[
+ \begin{pmatrix}t&a-t\\b-t&m+t-a-b\end{pmatrix},
+ \qquad \max(0,a+b-m)\le t\le\min(a,b).
+\]
+The margins and $t$ determine all four counts. Every orientation must
+use the same $t$, even for parallel links.
+
+For $W$ disjoint from $\{j,k\}$, the two-cut test on the chosen
+nontrivial sides requires
+\[
+ M(W)+2q(W)+2r(W)+2t\le 2L_2(d(W)+|q|+|r|).
+\]
+The other three orientations use the corresponding complementary
+vectors and entries of the same table. Refining a side must partition
+$t$ among its children. These necessary conditions follow by counting
+paired ends (\id{cross_bound}, \id{crossTest_ok}, \id{branch_laws}).
+
+\begin{lemma}\label{lem:finite}
+$\search(9,17)=\false$.
+\end{lemma}
+\begin{proof}
+For each remaining visit the checker verifies the degree tag and
+$d_0=0$. The remainder is therefore empty. Every slot of degree at
+least four must be a tree. For these slots the checked lists cover
+all branch vectors, child decompositions and central triples required
+by a genuine layout (\id{library_ok}, \id{center_coverage}). A trace denies successive propositions about the
+existence of a side, a disjoint or nested pair, or an overlap of given
+size. Each step establishes an arithmetic contradiction or accounts for
+all required refinements or root placements using earlier denials.
+The checker compares the cited proposition, allowing the specified
+symmetry, and enforces a strictly earlier index. Induction by
+\id{step_sound} and \id{trace_sound} makes every denial valid.
+An accepted trace ends by denying the proposition $\mathsf{True}$.
+
+To handle a split proof, \id{proofCheck} requires a slot of degree
+at least four and runs \id{caseRuns} on its list of root triples.
+This recursion consumes one triple and one proof together. It accepts
+the base case only when both lists end at once. The root laws ensure
+that an actual realization supplies one of these triples. In the
+unsplit case it suffices to find a verified trace without a root
+restriction. Thus \id{proof_sound} and \id{overlap_sound} rule out
+every realization covered by a successful check.
+
+There are 4,739 direct cases and one split case.
+At visit 4,589 (one-based), slot 2 (zero-based) has three candidate
+roots. All three are covered. The 4,742 traces are checked in Lean.
+The theorem \id{discharge_order} identifies the ordered list of
+excluded visits with the entire remaining list, including repetitions. Consequently
+\id{remaining_excluded} and \id{final_step} prove the claim.
+\end{proof}
+
+\section{Proof of the bound and consequences}
+
+\begin{proof}[First proof of Theorem~\ref{thm:main}]
+Suppose $G(c)\le37$. The physical reduction gives a strong family
+with $\real(F,37)$. The simultaneous inequality and the forest
+construction imply $\search(9,17)=\true$ by \id{direct_case37}.
+This contradicts Lemma~\ref{lem:finite}.
+\end{proof}
+
+\begin{proof}[Second proof of Theorem~\ref{thm:main}]
+By Lemma~\ref{lem:min} the minimum network has $N\ge51$. Equality
+gives $\real(F,37)$ and hence the same positive test by
+\id{general_branch}. Lemma~\ref{lem:finite} excludes equality.
+Parity forces $N\ge53$, and minimality gives
+\[
+ 2G(c)=N_0+23\ge N+23\ge76 .\qedhere
+\]
+\end{proof}
+
+\pagebreak[2]
+The inequality $N\ge53$ is \id{Golay.Tensor.minimum_size53}.
+It also applies to any exact signed network satisfying the stated
+slot conditions. Indeed \id{signed_network_size53} labels the network
+using the target rows of Kuprel's verified five-layer circuit and
+minimizes the resulting realization. This argument makes no
+minimality assumption on the given signed network.
+
+Combining the theorem with the known constructions and Ye's
+depth obstruction gives
+\[
+ g(D)=\infty\ (D<5),\qquad 38\le g(5)\le44,\qquad
+ 38\le g(D)\le43\ (D\ge6).
+\]
+Any preparation of cost at most 42 can be placed within 42 layers
+by removing empty layers and combining neighboring local gates.
+If no such preparation exists, the six-layer upper bound is optimal.
+Thus $g(42)=g(\infty)$, as in Kuprel's \id{A50.stabilizes}.
+The exact function remains undetermined. In particular the bound
+does not decide whether 43 CNOTs suffice at depth five or 42 suffice
+at any depth. A circuit of cost 38 would force core order 30 and
+$\search(8,27)=\true$ by \id{Phase2M.both_routes38}. A passing
+forest alone would supply no such circuit.
+
+\section{Formal verification and reproducibility}
+
+We use Ye's original \id{Circuit} type~\cite{ye}. The predicate
+\id{Layer.valid} requires the flattened list of controls and targets
+to have no duplicate. The amplitudes are Gaussian integers with
+a common factor $1/\sqrt2$ omitted at each Hadamard. The predicate
+\id{exactRay} requires one nonzero amplitude on all words of $U$
+and zero elsewhere. Normalizing therefore gives the specified ray.
+
+The free gates $H,S$ in this type generate the single-qubit Clifford
+group up to global phase. Conjugation by them generates all
+permutations of the three Pauli axes up to signs. After correcting
+the permutation, the signs on $X,Z$ determine that on $Y=iXZ$ and
+can be corrected by $Z=S^2$ and $X=HZH$. Any operator commuting
+with both $X$ and $Z$ is scalar.
+
+The declarations \id{Golay.circuit_ge38} and
+\id{Golay.circuit_minimum_ge38} have the same type.
+\begin{center}\small
+\begin{tabular}{l}
+\id{(c : Circuit) (hc : }$\forall$ \id{l} $\in$ \id{c.layers, l.valid)}\\
+\id{(v : exactRay (output c)) : }$38\le$ \id{totalCNOTs c}
+\end{tabular}
+\end{center}
+Their common finite input is itself a closed theorem,
+\id{Phase2M.Coverage.search9_17_eq_false}, with conclusion
+\[
+ \text{\id{Phase2M.Coverage.searchAt 9 17 = false}} .
+\]
+Completeness concerns every labeled forest satisfying the necessary
+tests. The proof depends on no completeness assumption about the
+programs generating the certificates.
+
+\paragraph{Data and code availability.}
+The preprint and supplementary proof archive are identified by
+\href{https://doi.org/10.5281/zenodo.25442589}{DOI 10.5281/zenodo.25442589}.
+The source for version 1.0.0 is at
+\begin{center}
+\small\url{https://github.com/alicanbozkurt/oqp-a50/tree/v1.0.0}
+\end{center}
+\noindent With the pinned tools installed, run \id{./verify.sh} at the package
+root. It regenerates the certificates, checks the Lean 4.37.0-rc2
+proofs, audits the axioms and replays each module with the toolchain's
+\id{leanchecker}. Only \id{propext}, \id{Classical.choice} and
+\id{Quot.sound} are permitted. Replay uses the same Lean kernel.
+
+\paragraph{AI assistance.}
+OpenAI ChatGPT and Codex assisted with mathematical exploration,
+certificate algorithms, Lean formalization, verification, literature
+review and writing. The proof package records the precise statements
+verified in Lean.
+
+\clearpage
+\begingroup
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{7}\raggedright\setlength{\itemsep}{3pt}
+\bibitem{a50} Open Quantum Problems.
+\href{https://openquantumproblems.com/p/A50}{A50, CNOT count and depth for preparing the Golay logical zero}.
+See also contributions \issue{100}, \issue{140} and \issue{162}.
+\bibitem{pr} A. Paetznick and B. W. Reichardt.
+\href{https://arxiv.org/abs/1106.2190v2}{Fault-tolerant ancilla preparation and noise threshold lower bounds for the 23-qubit Golay code}.
+\emph{Quantum Information and Computation} \textbf{12} (2012), 1034--1080.
+\href{https://doi.org/10.26421/QIC12.11-12-10}{DOI 10.26421/QIC12.11-12-10}.
+\bibitem{doherty} M. Doherty et al.
+\href{https://arxiv.org/abs/2603.17743v1}{Fast stabilizer state preparation via AI-optimized graph decimation}.
+arXiv:2603.17743v1 (2026), Table I.
+\bibitem{ganesan} Harish Santhanalakshmi Ganesan.
+\href{https://arxiv.org/abs/2610.35579v1}{Infinity Machine: a self-improving AI agent for research}.
+arXiv:2610.35579v1 (2026), Appendix A.4.
+\bibitem{gulebay} T. M. G\"ulebay.
+\href{https://doi.org/10.5281/zenodo.24938991}{State Preparation and Syndrome Extraction for Quantum Error Correction: Exact CNOT Counts for CSS States, Measurements on Superconducting Processors, and Schedules for Bivariate Bicycle Codes}.
+Zenodo v1.0 (2026), Section 9.3, Tables 6--7. DOI 10.5281/zenodo.24938991.
+\bibitem{ye} A. Ye.
+\href{https://github.com/ansonye42/golay-depth-five/tree/f4828a33fb342f7388dc00fabd3dbfb62d2e60ae}{Five CNOT layers are necessary and sufficient for the quantum Golay logical zero}.
+Lean development v1.0.0 (2026), \id{ansonye42/golay-depth-five},
+commit \id{f4828a33fb342f7388dc00fabd3dbfb62d2e60ae}.
+\bibitem{kuprel} B. Kuprel.
+\href{https://github.com/Kuprel/oqm-a50/tree/f20f6764e3a299194ce650d8b66b70e0c51f4710}{Preparing the Golay logical zero. 44 CNOTs in five layers and a lower bound of 37 at any depth}.
+Paper and Lean development (2026), \id{Kuprel/oqm-a50},
+commit \id{f20f6764e3a299194ce650d8b66b70e0c51f4710}.
+\end{thebibliography}
+\endgroup
+\end{document}
